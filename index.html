@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bryan Almeida</title>
-<meta name="claude:search" content="Portfólio de Bryan Almeida, gerente de operações de e-commerce e marketplaces. Mostra o caso Lotus no Mercado Livre, dois resultados de vendas, os serviços, a trajetória, uma calculadora de margem por venda e o contato. Visual amarelo e azul com uma caixa e etiqueta de envio ilustradas.">
+<meta name="claude:search" content="Portfólio de Bryan Almeida, gerente de operações de e-commerce e marketplaces. Mostra o caso Lotus no Mercado Livre, dois resultados de vendas, uma galeria de designs, as ferramentas por categoria, os serviços, a trajetória, uma calculadora de margem por venda e o contato. Visual amarelo e azul com uma caixa e etiqueta de envio ilustradas.">
 <meta name="description" content="Gestão de marketplaces por projeto: catálogo, preços, anúncios, estoque e expedição. Cinco anos de experiência em e-commerce e marketing digital.">
 <meta property="og:title" content="Bryan Almeida, gestão de marketplaces">
 <meta property="og:description" content="Catálogo, preços, anúncios, estoque e expedição, por projeto e 100% remoto.">
@@ -61,6 +61,14 @@ ol,ul{list-style:none;margin:0;padding:0}
 .bar i{height:34px;background:#8f9bff;border-radius:3px}.bar.win i{background:var(--sun)}
 .bar b{font-size:20px;font-stretch:85%;white-space:nowrap}
 
+.arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;align-items:start}
+figure{margin:0}.w3{grid-column:span 3}.w2{grid-column:span 2}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+figcaption{margin-top:10px;font-size:15px;color:var(--soft)}figcaption b{display:block;color:var(--ink);font-size:16px}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:32px}
+.tools li li{padding:9px 0;border-top:1px solid #ffffff59;font-size:18px;font-weight:600}
+.tools h3{color:var(--sun);margin-bottom:10px}
+
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;margin-top:8px}
 .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start}
 label{display:grid;gap:6px;font-weight:600;font-size:15px;align-content:end}
@@ -80,18 +88,18 @@ input{width:100%;height:48px;padding:0 12px;border:2px solid var(--ink);border-r
 .jobs time{font-weight:700;color:var(--blue)}
 .jobs small{display:block;margin-top:6px;font-size:15px;font-weight:600}
 .jobs p{color:var(--soft)}
-.know{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:36px;padding-top:32px;border-top:4px solid var(--ink)}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-top:36px;padding-top:32px;border-top:4px solid var(--ink)}
 .know p{color:var(--soft);font-size:16px}
 .mail{display:block;margin:22px 0;font-size:clamp(20px,4.2vw,40px);font-weight:800;font-stretch:85%;overflow-wrap:anywhere}
 footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15px}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid var(--blue);margin-left:9px}.flow li{padding:0 0 24px 28px}.flow li::before{top:2px;left:-13px}.flow li:last-child{padding-bottom:0}}
-@media(max-width:680px){.hero .in,.nums,.serv,.know,.wins{grid-template-columns:minmax(0,1fr)}.hero .in{gap:12px}.jobs li{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:800px){nav a:not(.keep){display:none}}
+@media(max-width:680px){.arts,.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.arts .w3,.arts .w2{grid-column:span 2}.hero .in,.nums,.serv,.know,.wins{grid-template-columns:minmax(0,1fr)}.hero .in{gap:12px}.jobs li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){nav a:not(.keep){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav aria-label="Principal"><b>Bryan Almeida</b><a href="#caso">Caso Lotus</a><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#margem">Calculadora</a><a class="keep" href="#contato">Contato</a></nav>
+<nav aria-label="Principal"><b>Bryan Almeida</b><a href="#caso">Caso Lotus</a><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#design">Design</a><a href="#ferramentas">Ferramentas</a><a href="#margem">Calculadora</a><a class="keep" href="#contato">Contato</a></nav>
 
 <header class="band hero sun"><div class="in">
 <div>
@@ -169,6 +177,24 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 </ul>
 </div></section>
 
+<section class="band" id="design"><div class="in">
+<h2>Design que ajuda o produto a vender</h2>
+<p class="lead">Também crio a parte visual da loja, do banner principal às fotos do anúncio.</p>
+<div class="arts">
+<figure class="w3"><img src="img/caprime-site.jpg" width="1520" height="322" alt="Banner verde e creme com a frase Conectando pessoas e produtos de qualidade"><figcaption><b>Caprime Commerce, banner da loja</b> Feito na época da Mobimax. Em dezembro de 2026 ainda estava na página inicial do <a href="https://www.caprime.com.br/" rel="noopener">site da marca</a>.</figcaption></figure>
+<figure class="w2"><img loading="lazy" src="img/carregador.jpg" width="1056" height="540" alt="Banner de lançamento de um carregador 3 em 1 sobre um pedestal branco"><figcaption><b>Caprime Commerce, lançamento de produto</b> Banner de um carregador 3 em 1, fotografado na tela durante a criação.</figcaption></figure>
+<figure><img loading="lazy" src="img/caprime-celular.jpg" width="374" height="290" alt="Loja Caprime no celular com banner de teclado e mousepad"><figcaption><b>Caprime Commerce, versão para celular</b> Teste da página inicial na Shopify.</figcaption></figure>
+<figure><img loading="lazy" src="img/spots.jpg" width="629" height="629" alt="Três spots pretos para trilho com uma sala iluminada ao fundo"><figcaption><b>CTB Iluminação, spots para trilho</b> Foto de anúncio com o produto e o ambiente.</figcaption></figure>
+<figure><img loading="lazy" src="img/pendentes.jpg" width="634" height="634" alt="Kit de seis pendentes verdes com detalhe do soquete"><figcaption><b>CTB Iluminação, kit de pendentes</b> Uma série com a mesma composição para cada cor e quantidade.</figcaption></figure>
+<figure><img loading="lazy" src="img/ponto-led.jpg" width="630" height="630" alt="Arte da lâmpada bulbo filamento da Ponto LED"><figcaption><b>Ponto LED, lâmpada de filamento</b> Arte de produto da época da Bio LED.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band blue" id="ferramentas"><div class="in">
+<h2>Ferramentas que eu uso</h2>
+<ul class="tools" id="tools"></ul>
+</div></section>
+
 <section class="band" id="margem"><div class="in">
 <h2>Quanto sobra em cada venda?</h2>
 <p class="lead">Troque os números pelos do seu produto. Vale fazer essa conta antes de mexer em preço ou campanha.</p>
@@ -183,7 +209,6 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <h2>Por onde passei</h2>
 <ul class="jobs" id="jobs"></ul>
 <div class="know">
-<div><h3>Ferramentas</h3><p>Bling, AnyMarket, UpSeller, Shopify, Excel, Canva, Photoshop e CapCut Pro.</p></div>
 <div><h3>Certificação</h3><p>Mercado Livre Product Ads, emitida em novembro de 2025 e válida até novembro de 2027.</p></div>
 <div><h3>Formação técnica</h3><p>Design Gráfico na SAGA e Marketing na Escola Server, de 2018 a 2020.</p></div>
 </div>
@@ -207,13 +232,23 @@ const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 let x=100;
 $('bars').innerHTML=[3,6,2,4,7,2,5,3,8,2,4,3,6,2,7,4,2,5,3,6,2,8,3,4,2,6,3,5].map(w=>{const r=`<rect x="${x}" y="384" width="${w}" height="32"/>`;x+=w+6.2;return r}).join('');
 
+// Ferramentas por categoria
+$('tools').innerHTML=[
+['Marketplaces',['Mercado Livre','Amazon','Shopee','Magalu','Americanas']],
+['ERP, integração e expedição',['Bling','AnyMarket','UpSeller']],
+['Mídia paga',['Mercado Livre Ads','Meta Ads']],
+['Design e vídeo',['Canva','Adobe Photoshop','CapCut Pro']],
+['Loja própria e planilhas',['Shopify','Excel']],
+['Inteligência artificial',['ChatGPT','Claude']]
+].map(([c,l])=>`<li><h3>${c}</h3><ul>${l.map(t=>`<li>${t}</li>`).join('')}</ul></li>`).join('');
+
 // Trajetória
 $('jobs').innerHTML=[
 ['2026 até hoje','Lotus','Gerente de Operações de E-commerce','Implantação e gestão do canal: catálogo, preços, promoções, mídia paga e expedição.','Mercado Livre'],
 ['2025','Mobimax','Analista de E-commerce Júnior','Análise de vendas por SKU, conversão e Buy Box, atualização de anúncios e materiais gráficos.','Mercado Livre e Amazon'],
 ['2024 a 2025','Bio LED Brasil','Analista de E-commerce','Planejamento de anúncios, acompanhamento de campanhas e revisão de títulos, descrições e imagens.','Mercado Livre Ads e Americanas'],
 ['2023 a 2024','ANTU','Analista de E-commerce','Gestão do catálogo, campanhas sazonais e ações de reputação da loja.','Magalu'],
-['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais.','Mercado Livre, Americanas, Shopee e Magalu']
+['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais e criação de imagens para os produtos.','Mercado Livre, Americanas, Shopee e Magalu']
 ].map(([t,e,c,d,m])=>`<li><time>${t}</time><div><h3>${e}</h3>${c}</div><div><p>${d}</p><small>${m}</small></div></li>`).join('');
 
 // Calculadora de margem
