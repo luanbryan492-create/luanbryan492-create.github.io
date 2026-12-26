@@ -33,7 +33,8 @@ nav b{margin-right:auto;font-size:19px}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .hero{padding-top:clamp(20px,3vw,44px);padding-bottom:0}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:end}
-.hero .in>div{padding-bottom:28px}
+.hero .in{row-gap:0}.hero .pic{grid-area:1/2/3/3}.hero .say{align-self:end}.hero .crate{padding-bottom:28px;align-self:start}
+.hero .pic{overflow:visible}.hero .code,.hi,.tag,.stamp,#out,#redo,.all{display:none}
 .hero p{margin:18px 0 26px;font-size:19px}
 .hero svg{display:block;width:100%;height:auto}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -103,6 +104,7 @@ figcaption{margin-top:10px;font-size:15px;color:var(--soft)}figcaption b{display
 @keyframes grow{from{transform:scaleX(0)}}
 @keyframes rise{from{transform:translateY(26px)}}
 @keyframes drop{0%{transform:translateY(-150px)}65%{transform:none}80%{transform:translateY(-14px)}}
+@keyframes cardup{from{transform:translateY(190px)}}
 @keyframes hop{35%{transform:translateY(-34px) rotate(-1.2deg)}70%{transform:none}84%{transform:translateY(-7px)}}
 @keyframes shade{from{transform:scaleX(.5)}}
 @keyframes draw{from{stroke-dashoffset:70}}
@@ -111,6 +113,8 @@ figcaption{margin-top:10px;font-size:15px;color:var(--soft)}figcaption b{display
 @keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.25)}}
 @media(prefers-reduced-motion:no-preference){
 #box{animation:drop .9s ease-in both}
+#card{animation:cardup .7s 1.1s cubic-bezier(.3,1.4,.5,1) both}
+.away *{animation-play-state:paused!important}
 #box.hop{animation:hop .6s ease-out;transform-origin:250px 464px}
 #shade{animation:shade .9s ease-in both;transform-origin:300px 460px}
 #check{stroke-dasharray:70;animation:draw .5s 1.1s ease-out both}
@@ -150,6 +154,56 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 @media(max-width:860px){.kit{grid-template-columns:minmax(0,1fr)}.info{position:static;min-height:0;margin-top:14px}}
 @media(max-width:680px){.arts{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.arts .w3,.arts .w2{grid-column:span 2}.hero .in,.nums,.serv,.know,.wins,.talk{grid-template-columns:minmax(0,1fr)}.hero .in{gap:12px}.jobs li{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:960px){nav a:not(.keep){display:none}}
+/* Celular: a primeira tela é a própria caixa, e a pergunta vem impressa na etiqueta */
+@media(max-width:680px){
+nav{padding-block:4px}
+.hero{padding:0}
+.hero .in{display:flex;flex-direction:column;gap:0;min-height:calc(100svh - 52px)}
+.hero .say{align-self:auto;padding:8px 20px 0}
+.hero h1{font-size:clamp(31px,9.4vw,40px)}
+.hero .say p,.hero .pic{display:none}
+.hero .hi{display:block;align-self:center;width:calc(100% - 64px);max-width:none;margin:16px 0 -14px;padding:10px 16px 22px;border-top:6px solid var(--blue);border-radius:4px 4px 0 0;background:#fff;font-size:15px;line-height:1.4;transform:rotate(-1.5deg)}.hi b{display:block;font-size:clamp(14px,4.3vw,18px);line-height:1.25}
+.crate{position:relative;padding:74px 16px 22px;background:linear-gradient(#dfa468,#c98848);overflow:hidden}
+.crate::before{content:"";position:absolute;inset:0 0 auto;height:44px;background:linear-gradient(#f6d0a2,#e9b67c);clip-path:polygon(7% 0,93% 0,100% 100%,0 100%);box-shadow:none}
+.crate::after{content:"";position:absolute;top:0;left:50%;width:76px;height:92px;margin-left:-38px;background:linear-gradient(#3a4be0 44px,#2536c9 44px);clip-path:polygon(8% 0,92% 0,100% 48%,100% 100%,90% 94%,80% 100%,70% 94%,60% 100%,50% 94%,40% 100%,30% 94%,20% 100%,10% 94%,0 100%,0 48%)}
+.hero{background:linear-gradient(var(--sun) 50%,#c98848 50%)}
+.hero .crate{z-index:1;flex:1;align-self:auto;display:flex;padding-bottom:22px}
+.label{position:relative;z-index:1;width:100%;padding:0 14px 14px;border-radius:4px;background:#fff;box-shadow:0 7px 0 #7a4a1f59}
+.hero .label{display:grid;grid-template-rows:auto auto 1fr auto auto;max-height:480px}
+.tag{display:flex;justify-content:space-between;gap:12px;max-width:none;margin:0 -14px 14px!important;padding:8px 14px;border-radius:4px 4px 0 0;background:var(--ink);color:#fff;font-size:15px!important;line-height:1.4}
+.ask{font-size:clamp(20px,5.7vw,24px);margin-bottom:12px}
+.ask{grid-area:2/1}.go{grid-area:5/1}.pain{grid-area:3/1}.out{grid-area:2/1/4/2}.done .ask{visibility:hidden}
+.pain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pain button{min-height:62px;padding:6px 10px;font-size:17px;line-height:1.2;text-align:left;background:#fff6c2}
+.out{position:relative;visibility:hidden}
+#out{display:block;font-size:34px;font-stretch:82%;font-weight:850;line-height:1.05}
+.hero .ans{min-height:0;margin:8px 0 6px;font-size:16px;line-height:1.4}
+#redo{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--blue);font:700 16px Archivo,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.stamp{display:block;position:absolute;right:0;bottom:6px;padding:3px 10px;border:3px solid var(--blue);border-radius:5px;color:var(--blue);font-size:18px;font-stretch:80%;font-weight:850;transform:rotate(-7deg)}
+.done .pain{visibility:hidden}.done .out{visibility:visible}
+.hero .code{grid-area:4/1;display:block;width:100%!important;height:30px!important;margin:12px 0;color:var(--ink)}
+.go{justify-content:space-between;width:100%;min-height:58px}
+.nums{gap:0}.nums div{display:grid;grid-template-columns:9.6em minmax(0,1fr);gap:14px;align-items:center;padding:16px 0;border-top:2px solid #ffffff40}.nums div:first-child{border-top:0;padding-top:0}.nums strong{font-size:28px}.nums span{margin:0;font-size:16px;line-height:1.4}
+.jobs:not(.open) li:nth-child(n+4){display:none}.all{display:inline-flex;margin-top:8px}
+.talk{display:flex;flex-direction:column;gap:0}.talk>div:first-child{display:contents}#contato .crate{order:1;margin:24px max(-5vw,-20px) 0}.links{order:2}.talk .mail{margin:28px 0 16px}
+.talk .btn{justify-content:center;width:100%}.talk .btns{margin:14px 0 0}
+.float{overflow:visible}#ride{position:absolute;left:10px;top:-35px;will-change:transform}
+}
+@media(max-width:680px) and (max-height:700px){nav{padding-block:0}.hero .in{min-height:calc(100svh - 44px)}.hero .say{padding-top:2px}.hero h1{font-size:28px}.hero .hi{margin-top:10px;padding-top:6px}.hero .crate{padding-top:56px;padding-bottom:16px}.hero .crate::before{height:32px}.hero .crate::after{height:72px;background:linear-gradient(#3a4be0 32px,#2536c9 32px)}.tag{margin-bottom:10px!important;padding-block:5px}.code{height:18px!important;margin:10px 0}.pain button{min-height:52px;font-size:16px}#out{font-size:28px}.hero .ans{margin:4px 0 2px;font-size:15px}.go{min-height:52px}}
+@media(max-width:680px) and (prefers-reduced-motion:no-preference){
+.hero .hi{animation:peek .6s .7s cubic-bezier(.3,1.4,.5,1) both}
+.hero .label{animation:stick .55s .15s cubic-bezier(.3,1.3,.5,1) both}
+.done .out{animation:print .5s ease-out both}
+.done .stamp{animation:slam .3s .55s ease-in both}
+.done .go{animation:nudge .5s .9s ease-out}
+.code .beam{animation:sweep 3s 1s ease-in-out infinite}
+}
+@keyframes peek{from{transform:translateY(105%) rotate(0)}}
+@keyframes stick{from{transform:translateY(-46px) rotate(-5deg) scale(1.06)}}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(-10px)}}
+@keyframes slam{from{transform:rotate(-16deg) scale(2.4);opacity:0}}
+@keyframes nudge{40%{transform:translateY(-6px)}70%{transform:none}85%{transform:translateY(-2px)}}
+@keyframes sweep{50%{transform:translateX(314px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -157,18 +211,24 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <nav aria-label="Principal"><b>Bryan Almeida</b><a href="#resultados">Resultados</a><a href="#caso">Caso Lotus</a><a href="#ferramentas">ERP e ferramentas</a><a href="#servicos">Serviços</a><a href="#margem">Calculadora</a><a href="#design">Design</a><a class="keep" href="#contato">Contato</a></nav>
 
 <header class="band hero sun"><div class="in">
-<div>
+<div class="say">
 <h1>Eu cuido da sua loja nos marketplaces, do anúncio à entrega</h1>
-<p>ERP, preço, campanha, estoque e expedição na mesma mão. Trabalho de forma independente, por projeto e 100% remoto, de São Paulo para todo o Brasil.</p>
+<p><span class="more">ERP, preço, campanha, estoque e expedição na mesma mão. </span>Trabalho independente, por projeto e 100% remoto<span class="more">, de São Paulo para todo o Brasil</span>.</p>
+</div>
+<p class="hi"><b id="hi">Oi! Que bom ter você aqui.</b><span>Trabalho por projeto e 100% remoto.</span></p>
+<div class="crate"><div class="label" id="label">
+<p class="tag" aria-hidden="true"><b>Etiqueta de coleta</b><span>Bryan Almeida</span></p>
 <h2 class="ask" id="ask">O que mais trava sua loja hoje?</h2>
 <div class="opts pain" id="pain" role="group" aria-labelledby="ask"></div>
-<p class="ans" id="ans" aria-live="polite">Escolha uma opção e veja por onde eu começo.</p>
+<div class="out"><strong id="out"></strong><p class="ans" id="ans" aria-live="polite">Escolha uma opção e veja por onde eu começo.</p><button type="button" id="redo">Trocar resposta</button><span class="stamp" aria-hidden="true">Posso ajudar</span></div>
+<svg class="code" id="code" viewBox="0 0 320 34" preserveAspectRatio="none" aria-hidden="true"></svg>
 <a class="btn go" id="go" href="#contato"><span id="gotxt">Falar comigo</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3"/></svg></a>
-</div>
-<svg viewBox="0 0 600 500" role="img" aria-label="Caixa de papelão com etiqueta de envio em nome de Bryan Almeida">
+</div></div>
+<svg class="pic" viewBox="0 0 600 500" role="img" aria-label="Caixa de papelão com etiqueta de envio em nome de Bryan Almeida">
 <defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#dfa468"/><stop offset="1" stop-color="#cb8a4a"/></linearGradient><linearGradient id="s" x2="0" y2="1"><stop stop-color="#b57539"/><stop offset="1" stop-color="#99602c"/></linearGradient></defs>
 <path d="M0 500V438L90 412H600V500Z" fill="#f2b90a"/>
 <path id="shade" d="M60 462L470 462L600 404V500H20Z" fill="#c98f00" opacity=".55"/>
+<g id="card"><g transform="rotate(-4 350 40)"><path d="M212 -62H498V150H212Z" fill="#c98f00" opacity=".45"/><path d="M204 -70H490V150H204Z" fill="#fff"/><path d="M204 -70H490V-58H204Z" fill="#2536c9"/><g font-family="Archivo,Arial,sans-serif" fill="#17173a"><text id="hi2" x="226" y="-14" font-size="34" font-weight="850">Oi!</text><text x="226" y="18" font-size="21">Que bom ter você aqui.</text><text x="226" y="50" font-size="21" font-weight="700">Bryan</text></g></g></g>
 <g id="box"><path d="M50 150H450V464H50Z" fill="url(#f)"/>
 <path d="M450 150L556 92V396L450 464Z" fill="url(#s)"/>
 <path d="M50 150L164 92H556L450 150Z" fill="#efbd86"/>
@@ -257,6 +317,7 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <section class="band" id="trajetoria" style="padding-top:0"><div class="in">
 <h2>Por onde passei</h2>
 <ul class="jobs" id="jobs"></ul>
+<button class="btn alt all" id="all" type="button">Ver a trajetória completa</button>
 <div class="know">
 <div><h3>Certificação</h3><p>Mercado Livre Product Ads, emitida em novembro de 2025 e válida até novembro de 2027.</p></div>
 <div><h3>Formação técnica</h3><p>Design Gráfico na SAGA e Marketing na Escola Server, de 2018 a 2020.</p></div>
@@ -278,13 +339,13 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <section class="band sun" id="contato"><div class="in talk">
 <div><h2>Vamos conversar sobre a sua loja?</h2>
 <p style="margin-top:16px">A mensagem já está começada. Complete com o link da loja ou de um anúncio e envie.</p>
-<a class="mail" href="mailto:bryan.marketing@hotmail.com">bryan.marketing@hotmail.com</a>
-<a class="btn alt" href="https://www.linkedin.com/in/bryan-luan-85337421b/" rel="noopener">Ver LinkedIn</a></div>
-<div><label for="msg">Sua mensagem<textarea id="msg" rows="7"></textarea></label>
-<div class="btns"><a class="btn" id="send" href="mailto:bryan.marketing@hotmail.com">Abrir no meu e-mail</a><button class="btn alt" id="copy" type="button">Copiar mensagem</button></div></div>
+<div class="links"><a class="mail" href="mailto:bryan.marketing@hotmail.com">bryan.marketing@hotmail.com</a>
+<a class="btn alt" href="https://www.linkedin.com/in/bryan-luan-85337421b/" rel="noopener">Ver LinkedIn</a></div></div>
+<div class="crate"><div class="label"><p class="tag" aria-hidden="true"><b>Pronto para envio</b><span>Para Bryan Almeida</span></p><label for="msg">Sua mensagem<textarea id="msg" rows="7"></textarea></label>
+<div class="btns"><a class="btn" id="send" href="mailto:bryan.marketing@hotmail.com">Abrir no meu e-mail</a><button class="btn alt" id="copy" type="button">Copiar mensagem</button></div></div></div>
 </div></section>
 </main>
-<a class="float" id="float" href="#contato">Falar com Bryan</a>
+<a class="float" id="float" href="#contato"><svg id="ride" viewBox="0 0 44 36" width="44" height="36" aria-hidden="true"><path d="M2 12H32V36H2Z" fill="#dfa468"/><path d="M32 12L42 5V29L32 36Z" fill="#a96c34"/><path d="M2 12L12 5H42L32 12Z" fill="#efbd86"/><path d="M14 12L23 5H28L20 12V20H14Z" fill="#2536c9"/><path d="M5 23H18V32H5Z" fill="#fff"/><path d="M7 26H16M7 29H13" stroke="#17173a" stroke-width="1.5"/></svg><span id="floattxt">Falar com Bryan</span></a>
 <footer>Bryan Almeida. Gestão de marketplaces, São Paulo.</footer>
 
 <script>
@@ -295,6 +356,8 @@ const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 // Código de barras da etiqueta
 let x=100;
 $('bars').innerHTML=[3,6,2,4,7,2,5,3,8,2,4,3,6,2,7,4,2,5,3,6,2,8,3,4,2,6,3,5].map(w=>{const r=`<rect x="${x}" y="384" width="${w}" height="32"/>`;x+=w+6.2;return r}).join('');
+x=2;
+$('code').innerHTML=[3,6,2,4,7,2,5,3,8,2,4,3,6,2,7,4,2,5,3,6,2,8,3,4,2,6,3,5].map(w=>{const r=`<rect x="${x}" y="3" width="${w}" height="28" fill="currentColor"/>`;x+=w+7.2;return r}).join('')+'<rect class="beam" width="3" height="34" fill="#e0263c"/>';
 
 // Ferramentas: [nome, para que uso, empresas em que usei, uso no mercado, fonte]
 const anos={'CTB':[2023,2023],'Abella Tech':[2023,2023],'ANTU':[2023,2024],'Bio LED':[2024,2025],'Ponto LED':[2024,2025],'Mobimax':[2025,2025],'Lotus':[2026,2026]};
@@ -396,7 +459,7 @@ const pains=[
 ['Estoque bagunçado','Estoque certo','Começo cruzando o estoque físico com as reservas e os anúncios, por variação. Assim você não vende o que não tem.','Quero organizar a loja','Meu estoque não bate com o que está anunciado.'],
 ['Anúncio não aparece','Mais visitas','Começo por título, descrição e imagens com SEO para marketplaces, e só então coloco verba em anúncio.','Quero aparecer mais','Meus anúncios quase não aparecem na busca.']
 ];
-const msg=$('msg'),box=$('box');
+const phone=matchMedia('(max-width:680px)'),msg=$('msg'),box=$('box');
 const compose=t=>`Oi, Bryan! ${t}\n\nLink da loja ou do anúncio: \nOnde eu vendo hoje: `;
 const mail=()=>$('send').href='mailto:bryan.marketing@hotmail.com?subject='+encodeURIComponent('Quero sua ajuda com minha loja')+'&body='+encodeURIComponent(msg.value.replace(/\n/g,'\r\n'));
 let auto=compose('Quero melhorar minha loja nos marketplaces.');
@@ -408,12 +471,25 @@ $('pain').addEventListener('click',e=>{
   for(const o of $('pain').children)o.setAttribute('aria-pressed',o===b);
   const [,l,a,c,m]=pains[b.dataset.i];
   $('l1').textContent='Conteúdo';$('l2').textContent=l;
-  $('ans').textContent=a;$('gotxt').textContent=c;
+  $('ans').textContent=a;$('out').textContent=l;$('gotxt').textContent=$('floattxt').textContent=c;
+  $('label').classList.add('done');if(phone.matches)$('redo').focus({preventScroll:true});
   if(msg.value===auto){auto=msg.value=compose(m);mail()}
   box.classList.remove('hop');box.getBoundingClientRect();box.classList.add('hop');
 });
+$('redo').addEventListener('click',()=>{$('label').classList.remove('done');$('pain').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})});
+$('all').addEventListener('click',()=>{$('jobs').classList.add('open');$('all').remove()});
+
+// A caixa anda sobre o botão conforme a pessoa desce a página
+let tick;
+const ride=()=>{tick=0;const f=$('float').clientWidth-64,h=$('contato').offsetTop-innerHeight;$('ride').style.transform=`translateX(${f*Math.min(1,Math.max(0,scrollY/h))}px)`};
+addEventListener('scroll',()=>{if(phone.matches)tick||=requestAnimationFrame(ride)},{passive:true});
+
+// Boas-vindas conforme a hora de quem visita
+const hora=new Date().getHours(),oi=hora<5||hora>17?'Boa noite!':hora<12?'Bom dia!':'Boa tarde!';
+$('hi').textContent=oi+' Que bom ter você aqui.';$('hi2').textContent=oi;
+
 const parts={};
-const near=new IntersectionObserver(es=>{es.forEach(e=>parts[e.target.id||'top']=e.isIntersecting);$('float').classList.toggle('up',!parts.top&&!parts.contato)});
+const near=new IntersectionObserver(es=>{es.forEach(e=>parts[e.target.id||'top']=e.isIntersecting);document.querySelector('.hero').classList.toggle('away',!parts.top);$('float').classList.toggle('up',!parts.top&&!parts.contato)});
 near.observe(document.querySelector('.hero'));near.observe($('contato'));
 
 $('copy').addEventListener('click',async e=>{
