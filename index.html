@@ -61,8 +61,8 @@ ol,ul{list-style:none;margin:0;padding:0}
 .bar i{height:34px;background:#8f9bff;border-radius:3px}.bar.win i{background:var(--sun)}
 .bar b{font-size:20px;font-stretch:85%;white-space:nowrap}
 
-.arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;align-items:start}
-figure{margin:0}.w3{grid-column:span 3}.w2{grid-column:span 2}
+.arts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px;align-items:start}
+figure{margin:0}.w3{grid-column:span 4}.w2{grid-column:span 2}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
 figcaption{margin-top:10px;font-size:15px;color:var(--soft)}figcaption b{display:block;color:var(--ink);font-size:16px}
 .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:32px}
@@ -94,17 +94,17 @@ input{width:100%;height:48px;padding:0 12px;border:2px solid var(--ink);border-r
 footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15px}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid var(--blue);margin-left:9px}.flow li{padding:0 0 24px 28px}.flow li::before{top:2px;left:-13px}.flow li:last-child{padding-bottom:0}}
 @media(max-width:680px){.arts,.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.arts .w3,.arts .w2{grid-column:span 2}.hero .in,.nums,.serv,.know,.wins{grid-template-columns:minmax(0,1fr)}.hero .in{gap:12px}.jobs li{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:900px){nav a:not(.keep){display:none}}
+@media(max-width:960px){nav a:not(.keep){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav aria-label="Principal"><b>Bryan Almeida</b><a href="#caso">Caso Lotus</a><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#design">Design</a><a href="#ferramentas">Ferramentas</a><a href="#margem">Calculadora</a><a class="keep" href="#contato">Contato</a></nav>
+<nav aria-label="Principal"><b>Bryan Almeida</b><a href="#resultados">Resultados</a><a href="#caso">Caso Lotus</a><a href="#ferramentas">ERP e ferramentas</a><a href="#servicos">Serviços</a><a href="#margem">Calculadora</a><a href="#design">Design</a><a class="keep" href="#contato">Contato</a></nav>
 
 <header class="band hero sun"><div class="in">
 <div>
 <h1>Eu cuido da sua loja nos marketplaces, do anúncio à entrega</h1>
-<p>Cadastro, preço, campanha, estoque e expedição na mesma mão. Atendo por projeto, 100% remoto, de São Paulo para todo o Brasil.</p>
+<p>ERP, preço, campanha, estoque e expedição na mesma mão. Atendo por projeto, 100% remoto, de São Paulo para todo o Brasil.</p>
 <div class="btns"><a class="btn" href="#contato">Falar comigo</a><a class="btn alt" href="#margem">Calcular minha margem</a></div>
 </div>
 <svg viewBox="0 0 600 500" role="img" aria-label="Caixa de papelão com etiqueta de envio em nome de Bryan Almeida">
@@ -141,6 +141,19 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <div><strong>5 canais</strong><span>Mercado Livre, Amazon, Shopee, Magalu e Americanas</span></div>
 </div></section>
 
+<section class="band blue" id="resultados" style="padding-top:0"><div class="in">
+<h2>Duas viradas que conduzi</h2>
+<div class="wins">
+<article><h3>Uma loja que vendia pouco passou a vender todo mês</h3>
+<div class="bar"><i style="width:22.5%"></i><b>R$ 9 mil</b></div><div class="bar win"><i style="width:100%"></i><b>R$ 40 mil</b></div>
+<p>O e-commerce não chegava a R$ 9 mil por mês. Em um mês de trabalho foi a R$ 40 mil, e manteve esse patamar nos meses seguintes.</p></article>
+<article><h3>Um produto parado virou o de maior giro</h3>
+<div class="bar"><i style="width:10%"></i><b>R$ 1 mil</b></div><div class="bar win"><i style="width:100%"></i><b>R$ 10 mil</b></div>
+<p>Percebi que o campeão de vendas estava acabando e trabalhei outro item, com muito estoque. Ele saiu de cerca de R$ 1 mil para mais de R$ 10 mil em faturamento. Quando o primeiro acabou, as vendas não tiveram uma queda grande.</p></article>
+</div>
+<p class="note">Valores aproximados. Os nomes das empresas ficam reservados.</p>
+</div></section>
+
 <section class="band" id="caso"><div class="in">
 <h2>Lotus: um canal no Mercado Livre criado do zero</h2>
 <p class="lead">A Lotus ainda não tinha uma operação estruturada no Mercado Livre. Implantei o canal em 2026 e hoje gerencio todas as etapas, do cadastro ao pós-venda.</p>
@@ -154,17 +167,10 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <p style="margin-top:32px">Desde o segundo trimestre, também uso inteligência artificial na rotina para encontrar anúncios pausados, acompanhar pendências e conferir se as correções entraram no ar.</p>
 </div></section>
 
-<section class="band blue" id="resultados"><div class="in">
-<h2>Duas viradas que conduzi</h2>
-<div class="wins">
-<article><h3>Uma loja que vendia pouco passou a vender todo mês</h3>
-<div class="bar"><i style="width:22.5%"></i><b>R$ 9 mil</b></div><div class="bar win"><i style="width:100%"></i><b>R$ 40 mil</b></div>
-<p>O e-commerce não chegava a R$ 9 mil por mês. Em um mês de trabalho foi a R$ 40 mil, e manteve esse patamar nos meses seguintes.</p></article>
-<article><h3>Um produto parado virou o de maior giro</h3>
-<div class="bar"><i style="width:10%"></i><b>R$ 1 mil</b></div><div class="bar win"><i style="width:100%"></i><b>R$ 10 mil</b></div>
-<p>Percebi que o campeão de vendas estava acabando e trabalhei outro item, com muito estoque. Ele saiu de cerca de R$ 1 mil para mais de R$ 10 mil em faturamento. Quando o primeiro acabou, as vendas não tiveram uma queda grande.</p></article>
-</div>
-<p class="note">Valores aproximados. Os nomes das empresas ficam reservados.</p>
+<section class="band blue" id="ferramentas"><div class="in">
+<h2>ERP e ferramentas que eu domino</h2>
+<p class="lead">Cruzo o estoque físico com as reservas e os anúncios, e acompanho pedidos, etiquetas e prazos de coleta. A operação fica organizada antes de a campanha começar.</p>
+<ul class="tools" id="tools"></ul>
 </div></section>
 
 <section class="band sun" id="servicos"><div class="in">
@@ -175,24 +181,6 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <li><h3>Cuidar das campanhas</h3><p>Planejo e acompanho Mercado Livre Ads e Meta Ads, de olho em ROAS, ACOS e margem.</p></li>
 <li><h3>Organizar a rotina</h3><p>Acompanho estoque, pedidos, atendimento e devoluções, com relatórios por SKU.</p></li>
 </ul>
-</div></section>
-
-<section class="band" id="design"><div class="in">
-<h2>Design que ajuda o produto a vender</h2>
-<p class="lead">Também crio a parte visual da loja, do banner principal às fotos do anúncio.</p>
-<div class="arts">
-<figure class="w3"><img src="img/caprime-site.jpg" width="1520" height="322" alt="Banner verde e creme com a frase Conectando pessoas e produtos de qualidade"><figcaption><b>Caprime Commerce, banner da loja</b> Feito na época da Mobimax. Em dezembro de 2026 ainda estava na página inicial do <a href="https://www.caprime.com.br/" rel="noopener">site da marca</a>.</figcaption></figure>
-<figure class="w2"><img loading="lazy" src="img/carregador.jpg" width="1056" height="540" alt="Banner de lançamento de um carregador 3 em 1 sobre um pedestal branco"><figcaption><b>Caprime Commerce, lançamento de produto</b> Banner de um carregador 3 em 1, fotografado na tela durante a criação.</figcaption></figure>
-<figure><img loading="lazy" src="img/caprime-celular.jpg" width="374" height="290" alt="Loja Caprime no celular com banner de teclado e mousepad"><figcaption><b>Caprime Commerce, versão para celular</b> Teste da página inicial na Shopify.</figcaption></figure>
-<figure><img loading="lazy" src="img/spots.jpg" width="629" height="629" alt="Três spots pretos para trilho com uma sala iluminada ao fundo"><figcaption><b>CTB Iluminação, spots para trilho</b> Foto de anúncio com o produto e o ambiente.</figcaption></figure>
-<figure><img loading="lazy" src="img/pendentes.jpg" width="634" height="634" alt="Kit de seis pendentes verdes com detalhe do soquete"><figcaption><b>CTB Iluminação, kit de pendentes</b> Uma série com a mesma composição para cada cor e quantidade.</figcaption></figure>
-<figure><img loading="lazy" src="img/ponto-led.jpg" width="630" height="630" alt="Arte da lâmpada bulbo filamento da Ponto LED"><figcaption><b>Ponto LED, lâmpada de filamento</b> Arte de produto da época da Bio LED.</figcaption></figure>
-</div>
-</div></section>
-
-<section class="band blue" id="ferramentas"><div class="in">
-<h2>Ferramentas que eu uso</h2>
-<ul class="tools" id="tools"></ul>
 </div></section>
 
 <section class="band" id="margem"><div class="in">
@@ -212,6 +200,18 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <div><h3>Certificação</h3><p>Mercado Livre Product Ads, emitida em novembro de 2025 e válida até novembro de 2027.</p></div>
 <div><h3>Formação técnica</h3><p>Design Gráfico na SAGA e Marketing na Escola Server, de 2018 a 2020.</p></div>
 </div>
+</div></section>
+
+<section class="band" id="design"><div class="in">
+<h2>E o design também sai daqui</h2>
+<p class="lead">Quando a loja precisa, eu crio os banners e as fotos dos anúncios.</p>
+<div class="arts">
+<figure class="w3"><img src="img/caprime-site.jpg" width="1520" height="322" alt="Banner verde e creme com a frase Conectando pessoas e produtos de qualidade"><figcaption><b>Caprime Commerce, banner da loja</b> Feito na época da Mobimax. Em dezembro de 2026 ainda estava na página inicial do <a href="https://www.caprime.com.br/" rel="noopener">site da marca</a>.</figcaption></figure>
+<figure class="w2"><img loading="lazy" src="img/carregador.jpg" width="1056" height="540" alt="Banner de lançamento de um carregador 3 em 1 sobre um pedestal branco"><figcaption><b>Caprime Commerce, lançamento de produto</b> Banner de um carregador 3 em 1, fotografado na tela durante a criação.</figcaption></figure>
+<figure><img loading="lazy" src="img/spots.jpg" width="629" height="629" alt="Três spots pretos para trilho com uma sala iluminada ao fundo"><figcaption><b>CTB Iluminação, spots para trilho</b> Foto de anúncio com o produto e o ambiente.</figcaption></figure>
+<figure><img loading="lazy" src="img/ponto-led.jpg" width="630" height="630" alt="Arte da lâmpada bulbo filamento da Ponto LED"><figcaption><b>Ponto LED, lâmpada de filamento</b> Arte de produto da época da Bio LED.</figcaption></figure>
+</div>
+<p class="note">As marcas e os produtos pertencem às respectivas empresas. As peças aparecem aqui como registro do meu trabalho.</p>
 </div></section>
 
 <section class="band sun" id="contato"><div class="in">
@@ -234,8 +234,8 @@ $('bars').innerHTML=[3,6,2,4,7,2,5,3,8,2,4,3,6,2,7,4,2,5,3,6,2,8,3,4,2,6,3,5].ma
 
 // Ferramentas por categoria
 $('tools').innerHTML=[
-['Marketplaces',['Mercado Livre','Amazon','Shopee','Magalu','Americanas']],
 ['ERP, integração e expedição',['Bling','AnyMarket','UpSeller']],
+['Marketplaces',['Mercado Livre','Amazon','Shopee','Magalu','Americanas']],
 ['Mídia paga',['Mercado Livre Ads','Meta Ads']],
 ['Design e vídeo',['Canva','Adobe Photoshop','CapCut Pro']],
 ['Loja própria e planilhas',['Shopify','Excel']],
@@ -248,7 +248,7 @@ $('jobs').innerHTML=[
 ['2025','Mobimax','Analista de E-commerce Júnior','Análise de vendas por SKU, conversão e Buy Box, atualização de anúncios e materiais gráficos.','Mercado Livre e Amazon'],
 ['2024 a 2025','Bio LED Brasil','Analista de E-commerce','Planejamento de anúncios, acompanhamento de campanhas e revisão de títulos, descrições e imagens.','Mercado Livre Ads e Americanas'],
 ['2023 a 2024','ANTU','Analista de E-commerce','Gestão do catálogo, campanhas sazonais e ações de reputação da loja.','Magalu'],
-['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais e criação de imagens para os produtos.','Mercado Livre, Americanas, Shopee e Magalu']
+['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais e criação de imagens para os produtos. Também gerenciei a Abella Tech, loja de iluminação no Mercado Livre.','Mercado Livre, Americanas, Shopee e Magalu']
 ].map(([t,e,c,d,m])=>`<li><time>${t}</time><div><h3>${e}</h3>${c}</div><div><p>${d}</p><small>${m}</small></div></li>`).join('');
 
 // Calculadora de margem
