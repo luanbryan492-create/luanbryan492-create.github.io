@@ -49,7 +49,10 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .hero{padding-top:clamp(20px,3vw,44px);padding-bottom:0}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:end}
 .hero .in{row-gap:0}.hero .pic{grid-area:1/2/3/3}.hero .say{align-self:end}.hero .crate{padding-bottom:28px;align-self:start}
-.hero .pic{overflow:visible}.hero .code,.hi,.tag,.stamp,#out,#redo,.btn.all{display:none}
+.hero .pic{overflow:visible}
+/* A faixa azul é o chão: a caixa apoia nela */
+@media(min-width:681px){.hero{position:relative;z-index:1}.hero+main .nums{padding-top:clamp(76px,9vw,116px)}}
+.hero .code,.hi,.tag,.stamp,#out,#redo,.btn.all{display:none}
 .hero p{margin:18px 0 26px;font-size:19px}
 .hero svg{display:block;width:100%;height:auto}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -437,10 +440,9 @@ nav{padding-block:4px}
 <svg class="code" id="code" viewBox="0 0 320 34" preserveAspectRatio="none" aria-hidden="true"></svg>
 <a class="btn go" id="go" href="#contato"><span id="gotxt">Falar comigo</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3"/></svg></a>
 </div></div>
-<svg class="pic" viewBox="0 0 600 500" role="img" aria-label="Caixa de papelão com etiqueta de envio em nome de Bryan Almeida">
+<svg class="pic" viewBox="0 0 600 380" role="img" aria-label="Caixa de papelão com etiqueta de envio em nome de Bryan Almeida">
 <defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#dfa468"/><stop offset="1" stop-color="#cb8a4a"/></linearGradient><linearGradient id="s" x2="0" y2="1"><stop stop-color="#b57539"/><stop offset="1" stop-color="#99602c"/></linearGradient></defs>
-<path d="M0 500V438L90 412H600V500Z" fill="#f2b90a"/>
-<path id="shade" d="M60 462L470 462L600 404V500H20Z" fill="#c98f00" opacity=".55"/>
+<path id="shade" d="M56 464L450 464L556 396L640 402L524 476H70Z" fill="#17173a" opacity=".45"/>
 <g id="card"><g transform="rotate(-4 350 40)"><path d="M212 -62H498V150H212Z" fill="#c98f00" opacity=".45"/><path d="M204 -70H490V150H204Z" fill="#fff"/><path d="M204 -70H490V-58H204Z" fill="#2536c9"/><g font-family="Archivo,Arial,sans-serif" fill="#17173a"><text id="hi2" x="226" y="-14" font-size="34" font-weight="850">Oi!</text><text x="226" y="18" font-size="21">Que bom ter você aqui.</text><text x="226" y="50" font-size="21" font-weight="700">Bryan</text></g></g></g>
 <g id="box"><path d="M50 150H450V464H50Z" fill="url(#f)"/>
 <path d="M450 150L556 92V396L450 464Z" fill="url(#s)"/>
