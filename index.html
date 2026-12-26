@@ -67,6 +67,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .go{gap:12px;min-height:56px;font-size:19px}.go svg{transition:transform .2s}.hero .go svg{width:22px}.go:hover svg{transform:translateX(5px)}
 .talk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px}
 .talk .mail{font-size:clamp(19px,2.3vw,28px)}
+.agenda{margin:20px 0;padding-top:16px;border-top:2px solid var(--ink)}.agenda b{display:block}.agenda button{display:block;font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:10px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 textarea{width:100%;padding:14px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:17px/1.5 Archivo,Arial,sans-serif;resize:vertical}
 .talk .btns{margin-top:14px}
 .float{display:none}
@@ -409,7 +410,7 @@ nav{padding-block:4px}
      "name": "Como contratar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Pelo e-mail bryan.marketing@hotmail.com ou pelo LinkedIn. Ajuda mandar o link da loja ou de um anúncio e dizer onde ela vende hoje."
+      "text": "Pelo e-mail bryan.marketing@hotmail.com ou pelo LinkedIn. Ajuda mandar o link da loja ou de um anúncio e dizer onde ela vende hoje. As reuniões são de manhã, até 13h30 no horário de Brasília, com hora marcada. Ele atende poucos clientes por vez."
      }
     }
    ]
@@ -559,13 +560,14 @@ nav{padding-block:4px}
 <details><summary>Em quais marketplaces ele já trabalhou?</summary><p>Mercado Livre, Amazon, Shopee, Magalu e Americanas. Tem a certificação Mercado Livre Product Ads, concluída com nota 100 em novembro de 2025.</p></details>
 <details><summary>Quais ERPs e integradores ele já usou?</summary><p>Bling, Tiny, Totvs, AnyMarket e UpSeller. Também trabalha com Excel, Shopify e Wix.</p></details>
 <details><summary>Ele atende empresas de fora de São Paulo? Faz visita presencial?</summary><p>Sim. O trabalho é remoto, por projeto, para empresas de todo o Brasil. Ele também faz visita presencial em qualquer cidade do país. A visita e as despesas de viagem são cobradas à parte e combinadas antes.</p></details>
-<details><summary>Como contratar?</summary><p>Pelo e-mail bryan.marketing@hotmail.com ou pelo LinkedIn. Ajuda mandar o link da loja ou de um anúncio e dizer onde ela vende hoje.</p></details>
+<details><summary>Como contratar?</summary><p>Pelo e-mail bryan.marketing@hotmail.com ou pelo LinkedIn. Ajuda mandar o link da loja ou de um anúncio e dizer onde ela vende hoje. As reuniões são de manhã, até 13h30 no horário de Brasília, com hora marcada. Ele atende poucos clientes por vez.</p></details>
 </div>
 </div></section>
 
 <section class="band sun" id="contato"><div class="in talk">
 <div><h2>Vamos conversar sobre a sua loja?</h2>
 <p style="margin-top:16px">A mensagem já está começada. Complete com o link da loja ou de um anúncio e envie.</p>
+<p class="agenda"><b>Reuniões de manhã, até 13h30, com hora marcada.</b> Horário de Brasília. Atendo poucos clientes por vez, para cumprir os prazos de cada um. <button id="reuniao" type="button">Pedir um horário</button></p>
 <div class="links"><a class="mail" href="mailto:bryan.marketing@hotmail.com">bryan.marketing@hotmail.com</a>
 <a class="btn alt" href="https://www.linkedin.com/in/bryan-luan-85337421b/" rel="noopener">Ver LinkedIn</a></div></div>
 <div class="crate"><div class="label"><p class="tag" aria-hidden="true"><b>Pronto para envio</b><span>Para Bryan Almeida</span></p><label for="msg">Sua mensagem<textarea id="msg" rows="7"></textarea></label>
@@ -651,7 +653,7 @@ $('jobs').innerHTML=[
 ['2024 a 2025','Bio LED Brasil','Analista de E-commerce','Planejamento de anúncios, acompanhamento de campanhas e revisão de títulos, descrições e imagens, também para a Ponto LED.','Mercado Livre e Shopee'],
 ['2023 a 2024','ANTU','Analista de E-commerce','Gestão do catálogo, campanhas sazonais e ações de reputação da loja.','Magalu'],
 ['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais e criação de imagens para os produtos. Também gerenciei a Abella Tech, loja de iluminação no Mercado Livre.','Mercado Livre, Americanas, Shopee e Magalu'],
-['2019 a 2022','Antes dos marketplaces','Marketing, vídeo e sites','Redes sociais e design na Leardi, copywriting e vídeo na Ayra Carangos, criação de site na Camvinc e supervisão de e-commerce na Lopes Imobiliária.','Base de comunicação e design'],
+['2019 a 2022','Antes dos marketplaces','Marketing, anúncios e contratos','Na Ayra Carangos, cuidei das redes sociais, fotografei os carros e fiz as artes dos anúncios. Na Lopes Positano, gerenciei os leads e os pacotes de anúncio em portais como a OLX. No mesmo grupo, cuidei de contratos, prazos e boletos na Cruz de Malta Afiançadora e fiz o site da Camvinc. Também passei pela Leardi, com redes sociais e design.','Base de marketing, atendimento e organização'],
 ['Projeto','Lorys Fashion','Meta Ads, design e vídeo','Loja física no Brás, em São Paulo. Gerenciei o Meta Ads e ajudei com design e edição de vídeo. Depois ajudei a direcionar o trabalho para outros profissionais.','Meta Ads']
 ].map(([t,e,c,d,m])=>`<li><time>${t}</time><div><h3>${e}</h3>${c}</div><div><p>${d}</p><small>${m}</small></div></li>`).join('');
 
@@ -724,12 +726,15 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
   history.replaceState(null,'',location.pathname+location.search);
 }));
 
-$('visita').addEventListener('click',()=>{
-  // não apaga o que a pessoa já escreveu
-  if(msg.value===auto)auto=msg.value=`Oi, Bryan! Quero marcar uma visita presencial.\n\nEmpresa: \nCidade: \nMelhores dias e horários: \nLink da loja: `;
-  else if(!msg.value.includes('visita presencial'))msg.value+='\n\nTambém quero marcar uma visita presencial.';
+// Pedidos de visita e de reunião começam a mensagem, sem apagar o que a pessoa já escreveu
+const pedir=(id,o,campos)=>$(id).addEventListener('click',()=>{
+  if(msg.value===auto)auto=msg.value=`Oi, Bryan! Quero marcar uma ${o}.\n\n${campos}`;
+  else if(!msg.value.includes(o))msg.value+=`\n\nTambém quero marcar uma ${o}.`;
   mail();
 });
+pedir('visita','visita presencial','Empresa: \nCidade: \nMelhores dias e horários: \nLink da loja: ');
+pedir('reuniao','reunião','Empresa: \nMelhores dias, de manhã até 13h30: \nLink da loja: ');
+$('reuniao').addEventListener('click',()=>{msg.focus({preventScroll:true});msg.scrollIntoView({block:'center'})});
 
 const parts={};
 const near=new IntersectionObserver(es=>{es.forEach(e=>parts[e.target.id||'top']=e.isIntersecting);document.querySelector('.hero').classList.toggle('away',!parts.top);$('float').classList.toggle('up',!parts.top&&!parts.contato)});
