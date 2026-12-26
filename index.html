@@ -55,7 +55,7 @@ textarea{width:100%;padding:14px;border:2px solid var(--ink);border-radius:6px;b
 .talk .btns{margin-top:14px}
 .float{display:none}
 
-.nums{display:grid;grid-template-columns:1.4fr 1fr .8fr 1.1fr;gap:24px 36px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px}
 .nums strong{display:block;font-size:clamp(34px,3.9vw,50px);font-stretch:80%;font-weight:850;line-height:1.05}
 .nums span{display:block;max-width:30ch;margin-top:6px}
 
@@ -70,8 +70,9 @@ ol,ul{list-style:none;margin:0;padding:0}
 .sun .serv p{color:var(--ink)}
 
 .wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:32px}
-.big{display:block;font-size:clamp(44px,6.4vw,80px);font-stretch:78%;font-weight:900;line-height:1;color:var(--sun)}
+.big{font-size:clamp(26px,3vw,36px);font-stretch:85%;font-weight:850;line-height:1.1;color:var(--sun)}
 .wins h3{font-size:20px;margin:6px 0 18px}.wins p{margin-top:18px}
+.wins .big+p{min-height:3.2em;margin:10px 0 18px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) 5.2em;gap:14px;align-items:center;margin-top:8px}
 .bar i{height:34px;background:#8f9bff;border-radius:3px}.bar.win i{background:var(--sun)}
 .bar b{font-size:20px;font-stretch:85%;white-space:nowrap}
@@ -194,23 +195,22 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 
 <main>
 <section class="band blue" aria-label="Resultados"><div class="in nums">
-<div><strong>+ de R$ 500 mil</strong><span>faturados, na minha estimativa, somando as empresas em que trabalhei</span></div>
 <div><strong>2019</strong><span>foi quando comecei em marketing e design. Em marketplaces, desde 2023</span></div>
 <div><strong>5 canais</strong><span>Mercado Livre, Amazon, Shopee, Magalu e Americanas</span></div>
 <div><strong>Certificação</strong><span>Mercado Livre Product Ads, válida até novembro de 2027</span></div>
 </div></section>
 
 <section class="band blue" id="resultados" style="padding-top:0"><div class="in">
-<h2>Quando eu assumo, o número muda</h2>
+<h2>Dois trabalhos e o que mudou</h2>
 <div class="wins">
-<article><strong class="big">4 vezes maior</strong><h3>Faturamento mensal da loja</h3>
+<article><h3 class="big">Uma loja que vendia pouco</h3><p>Quando comecei a cuidar do e-commerce, ele não chegava a R$ 9 mil por mês.</p>
 <div class="bar"><i style="width:22.5%"></i><b>R$ 9 mil</b></div><div class="bar win"><i style="width:100%"></i><b>R$ 40 mil</b></div>
-<p>O e-commerce não chegava a R$ 9 mil por mês. Em um mês de trabalho foi a R$ 40 mil, e manteve esse patamar nos meses seguintes.</p></article>
-<article><strong class="big">10 vezes maior</strong><h3>Faturamento de um produto parado</h3>
+<p>No primeiro mês de trabalho, as vendas foram a cerca de R$ 40 mil e ficaram perto disso nos meses seguintes.</p></article>
+<article><h3 class="big">Um produto parado no estoque</h3><p>O campeão de vendas estava acabando, e outro item tinha muito estoque e pouca saída.</p>
 <div class="bar"><i style="width:10%"></i><b>R$ 1 mil</b></div><div class="bar win"><i style="width:100%"></i><b>R$ 10 mil</b></div>
-<p>Percebi que o campeão de vendas estava acabando e trabalhei outro item, com muito estoque. Ele virou o de maior giro, saindo de cerca de R$ 1 mil para mais de R$ 10 mil em faturamento. Quando o primeiro acabou, as vendas não tiveram uma queda grande.</p></article>
+<p>Passei a trabalhar esse segundo item, que foi de cerca de R$ 1 mil para pouco mais de R$ 10 mil em vendas. Quando o primeiro acabou, a loja não sentiu uma queda grande.</p></article>
 </div>
-<p class="note">Valores aproximados. Os nomes das empresas ficam reservados.</p>
+<p class="note">São valores aproximados. Não cito os nomes das empresas aqui para preservar os números delas. Cada loja é um caso, e o resultado também depende de produto, preço e estoque.</p>
 </div></section>
 
 <section class="band" id="caso"><div class="in">
@@ -223,19 +223,19 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 <li><h3>Estoque</h3><p>Cruzamento do estoque físico com as reservas e o que está anunciado.</p></li>
 <li><h3>Expedição e pós-venda</h3><p>Separação, etiquetas no UpSeller e prazos de coleta combinados com a loja.</p></li>
 </ol>
-<p style="margin-top:32px">Desde o segundo trimestre, a inteligência artificial trabalha comigo na rotina. Ela ajuda a encontrar anúncios pausados, acompanhar pendências e conferir se as correções entraram no ar. Testo os principais modelos do mercado e uso o melhor para cada tarefa.</p>
+<p style="margin-top:32px">Desde o segundo trimestre, a inteligência artificial trabalha comigo na rotina. Ela ajuda a encontrar anúncios pausados, acompanhar pendências e conferir se as correções entraram no ar. Testo vários modelos e escolho conforme a tarefa.</p>
 </div></section>
 
 <section class="band blue" id="ferramentas"><div class="in">
-<h2>ERP e ferramentas que eu domino</h2>
+<h2>ERP e ferramentas com que já trabalhei</h2>
 <p class="lead">Cruzo o estoque físico com as reservas e os anúncios, e acompanho pedidos, etiquetas e prazos de coleta. Passe o mouse ou toque em uma ferramenta para ver como uso cada uma.</p>
 <div class="kit"><div class="tools" id="tools"></div><div class="info" id="info" aria-live="polite"></div></div>
 <p class="note">Os números de uso no mercado são divulgados pelas próprias empresas e foram consultados em dezembro de 2026.</p>
 </div></section>
 
 <section class="band sun" id="servicos"><div class="in">
-<h2>Operação, mídia, design e IA com uma só pessoa responsável</h2>
-<p class="lead" style="margin-bottom:0">Você não precisa coordenar quatro fornecedores. Fala direto com quem analisa, executa e responde pelo resultado do trabalho.</p>
+<h2>Como posso ajudar a sua loja</h2>
+<p class="lead" style="margin-bottom:0">Você fala direto comigo, e sou eu mesmo que analiso e faço o trabalho.</p>
 <ul class="serv">
 <li><h3>Abrir um canal de vendas</h3><p>Estruturo a loja no marketplace, com catálogo, variações, preços e rotina de envio.</p></li>
 <li><h3>Revisar anúncios</h3><p>Reescrevo títulos e descrições com SEO para marketplaces e aponto o que melhorar nas imagens.</p></li>
@@ -276,7 +276,7 @@ footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15p
 </div></section>
 
 <section class="band sun" id="contato"><div class="in talk">
-<div><h2>Sua loja pode ser meu próximo caso</h2>
+<div><h2>Vamos conversar sobre a sua loja?</h2>
 <p style="margin-top:16px">A mensagem já está começada. Complete com o link da loja ou de um anúncio e envie.</p>
 <a class="mail" href="mailto:bryan.marketing@hotmail.com">bryan.marketing@hotmail.com</a>
 <a class="btn alt" href="https://www.linkedin.com/in/bryan-luan-85337421b/" rel="noopener">Ver LinkedIn</a></div>
@@ -297,14 +297,17 @@ let x=100;
 $('bars').innerHTML=[3,6,2,4,7,2,5,3,8,2,4,3,6,2,7,4,2,5,3,6,2,8,3,4,2,6,3,5].map(w=>{const r=`<rect x="${x}" y="384" width="${w}" height="32"/>`;x+=w+6.2;return r}).join('');
 
 // Ferramentas: [nome, para que uso, empresas em que usei, uso no mercado, fonte]
-const anos={'CTB':[2023,2023],'ANTU':[2023,2024],'Bio LED':[2024,2025],'Mobimax':[2025,2025],'Lotus':[2026,2026]};
+const anos={'CTB':[2023,2023],'Abella Tech':[2023,2023],'ANTU':[2023,2024],'Bio LED':[2024,2025],'Ponto LED':[2024,2025],'Mobimax':[2025,2025],'Lotus':[2026,2026]};
+const todas=Object.keys(anos);
 const kit=[
 ['ERP, integração e expedição',[
- ['Bling','Produtos, estoque e pedidos em um só lugar.',[],'Mais de 300 mil usuários acessam todos os dias.','https://www.bling.com.br/sobre-o-bling'],
- ['AnyMarket','Anúncios, preço e estoque integrados em vários canais.',[],'Marcas como Havaianas, Nestlé e Lenovo usam a plataforma.','https://anymarket.com.br/cases'],
+ ['Bling','Produtos, estoque e pedidos em um só lugar.',['Mobimax'],'Mais de 300 mil usuários acessam todos os dias.','https://www.bling.com.br/sobre-o-bling'],
+ ['AnyMarket','Anúncios, preço e estoque integrados em vários canais.',['Mobimax'],'Marcas como Havaianas, Nestlé e Lenovo usam a plataforma.','https://anymarket.com.br/cases'],
+ ['Totvs','Sistema de gestão da empresa, usado junto com a operação de e-commerce.',['Mobimax']],
+ ['Tiny','ERP para pedidos, estoque e notas fiscais. Hoje faz parte da Olist.',['Mobimax'],'A Olist informa mais de 63 mil clientes.','https://olist.com/pt-br/solucoes-para-comercio'],
  ['UpSeller','Etiquetas, separação de pedidos e prazos de coleta.',['Lotus'],'Mais de 400 mil vendedores usam o sistema.','https://upseller.com/pt/']]],
 ['Inteligência artificial',[
- ['ChatGPT','Análises, textos de anúncio e apoio à rotina da operação.',[]],
+ ['ChatGPT','Análises, textos de anúncio e apoio à rotina da operação.',['Lotus']],
  ['Claude','Organização de projetos, conferência de informações e criação de páginas. Este site foi feito com ele.',[]],
  ['Gemini','Pesquisa e comparação de respostas entre modelos.',[]],
  ['Nano Banana','Criação e edição de imagens com a IA do Google.',[]],
@@ -312,22 +315,22 @@ const kit=[
  ['DeepSeek','Raciocínio passo a passo para conferir análises.',[]],
  ['Manus','Agente de IA para tarefas com várias etapas.',[]]]],
 ['Marketplaces',[
- ['Mercado Livre','Catálogo, preço, campanhas, Full, Flex, Coleta e pós-venda.',['CTB','Bio LED','Mobimax','Lotus']],
+ ['Mercado Livre','Catálogo, preço, campanhas, Full, Flex, Coleta e pós-venda.',['CTB','Abella Tech','Bio LED','Ponto LED','Mobimax','Lotus']],
  ['Amazon','Vendas por SKU, conversão e disputa da Buy Box.',['Mobimax']],
  ['Shopee','Análise do desempenho dos anúncios.',['CTB','Bio LED']],
- ['Magalu','Catálogo, campanhas sazonais e reputação da loja.',['CTB','ANTU','Bio LED']],
- ['Americanas','Planejamento e acompanhamento de anúncios.',['CTB','Bio LED']]]],
+ ['Magalu','Catálogo, campanhas sazonais e reputação da loja.',['CTB','ANTU']],
+ ['Americanas','Planejamento e acompanhamento de anúncios.',['CTB']]]],
 ['Mídia paga',[
- ['Mercado Livre Ads','Campanhas acompanhadas por ROAS, ACOS e margem. Tenho a certificação Product Ads, válida até novembro de 2027.',['Bio LED','Lotus']],
- ['Meta Ads','Campanhas e remarketing para trazer o cliente de volta.',[]]]],
+ ['Mercado Livre Ads','Campanhas acompanhadas por ROAS, ACOS e margem. Tenho a certificação Product Ads, válida até novembro de 2027.',['Mobimax','Lotus']],
+ ['Meta Ads','Campanhas e remarketing para trazer o cliente de volta, na Lotus e na Lorys Fashion.',['Lotus','Lorys Fashion']]]],
 ['Loja própria e planilhas',[
  ['Shopify','Página inicial e banners da loja.',['Mobimax'],'Milhões de empresas em mais de 175 países usam a plataforma.','https://www.shopify.com/news/shopify-q2-2026-financial-results'],
  ['Wix','Criação de sites e páginas de apresentação.',[]],
  ['Excel','Relatórios de vendas, margem e estoque por SKU.',[]]]],
 ['Design e vídeo',[
- ['Canva','Banners, artes de produto e fotos de anúncio.',['CTB','Bio LED','Mobimax']],
- ['Photoshop','Recorte, tratamento de imagem e materiais gráficos.',[]],
- ['CapCut Pro','Edição de vídeos. Também produzo para três canais próprios, sem apresentador.',[]]]]
+ ['Canva','Banners, artes de produto e fotos de anúncio.',todas],
+ ['Photoshop','Recorte, tratamento de imagem e materiais gráficos.',todas],
+ ['CapCut Pro','Edição de vídeos. Também produzo para três canais próprios, sem apresentador.',todas]]]
 ];
 $('tools').innerHTML=kit.map(([c,l],i)=>`<div><h3>${c}</h3><div class="opts">${l.map((t,j)=>`<button type="button" data-t="${i},${j}" aria-pressed="false">${t[0]}</button>`).join('')}</div></div>`).join('');
 const info=$('info'),wide=matchMedia('(min-width:861px)');
@@ -336,9 +339,9 @@ const show=b=>{
   if(b===on)return;
   const y=b.getBoundingClientRect().top;
   on?.setAttribute('aria-pressed','false');on=b;b.setAttribute('aria-pressed','true');
-  const [i,j]=b.dataset.t.split(','),[n,d,e,m,f]=kit[i][1][j],first=Math.min(...e.map(k=>anos[k][0]));
-  info.innerHTML=`<h3>${n}</h3><p>${d}</p>`+(e.length?`<div class="facts"><div><b>${e.length}</b>${e.length>1?'empresas em que usei':'empresa em que usei'}</div><div><b>${first}</b>${first===2026?'ano em que comecei':'primeiro ano de uso'}</div></div>
-<div class="gantt"><div><span></span>${[2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div>${e.map((k,q)=>`<div><b>${k}</b><i style="grid-column:${anos[k][0]-2021}/${anos[k][1]-2020};animation-delay:${q*.1}s"></i></div>`).join('')}</div>`:'')+(m?`<p class="mkt">${m} <a href="${f}" rel="noopener">Fonte</a></p>`:'');
+  const [i,j]=b.dataset.t.split(','),[n,d,e,m,f]=kit[i][1][j],comAno=e.filter(k=>anos[k]),first=Math.min(...comAno.map(k=>anos[k][0]));
+  info.innerHTML=`<h3>${n}</h3><p>${d}</p>`+(e.length?`<div class="facts"><div><b>${e.length}</b>${e.length>1?'empresas em que usei':'empresa em que usei'}</div>${comAno.length===e.length?`<div><b>${first}</b>${first===2026?'ano em que comecei':'primeiro ano de uso'}</div>`:''}</div>
+<div class="gantt"><div><span></span>${[2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div>${comAno.map((k,q)=>`<div><b>${k}</b><i style="grid-column:${anos[k][0]-2021}/${anos[k][1]-2020};animation-delay:${q*.1}s"></i></div>`).join('')}</div>`:'')+(m?`<p class="mkt">${m} <a href="${f}" rel="noopener">Fonte</a></p>`:'');
   place();
   if(!wide.matches&&ready)scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'});
 };
@@ -354,8 +357,8 @@ show(document.querySelector('[data-t="2,0"]'));ready=true;
 // Trajetória
 $('jobs').innerHTML=[
 ['2026 até hoje','Lotus','Gerente de Operações de E-commerce','Implantação e gestão do canal: catálogo, preços, promoções, mídia paga e expedição.','Mercado Livre'],
-['2025','Mobimax','Analista de E-commerce Júnior','Análise de vendas por SKU, conversão e Buy Box, atualização de anúncios e materiais gráficos.','Mercado Livre e Amazon'],
-['2024 a 2025','Bio LED Brasil','Analista de E-commerce','Planejamento de anúncios, acompanhamento de campanhas e revisão de títulos, descrições e imagens.','Mercado Livre, Americanas, Shopee e Magalu'],
+['2025','Mobimax','Analista de E-commerce Júnior','Análise de vendas por SKU, conversão e Buy Box, atualização de anúncios e materiais gráficos. Rotina com Bling, AnyMarket, Totvs e Tiny.','Mercado Livre e Amazon'],
+['2024 a 2025','Bio LED Brasil','Analista de E-commerce','Planejamento de anúncios, acompanhamento de campanhas e revisão de títulos, descrições e imagens, também para a Ponto LED.','Mercado Livre e Shopee'],
 ['2023 a 2024','ANTU','Analista de E-commerce','Gestão do catálogo, campanhas sazonais e ações de reputação da loja.','Magalu'],
 ['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais e criação de imagens para os produtos. Também gerenciei a Abella Tech, loja de iluminação no Mercado Livre.','Mercado Livre, Americanas, Shopee e Magalu'],
 ['2019 a 2022','Antes dos marketplaces','Marketing, vídeo e sites','Redes sociais e design na Leardi, copywriting e vídeo na Ayra Carangos, criação de site na Camvinc e supervisão de e-commerce na Lopes Imobiliária.','Base de comunicação e design']
@@ -388,7 +391,7 @@ calc();
 
 // Abertura: o cliente escolhe o problema e recebe a resposta na hora
 const pains=[
-['Vendo pouco','Mais vendas','Começo por catálogo, preço e campanha dos produtos com mais chance de girar. Já conduzi uma loja de R$ 9 mil para R$ 40 mil por mês.','Quero vender mais','Minha loja está vendendo pouco e quero entender por onde começar.'],
+['Vendo pouco','Mais vendas','Começo por catálogo, preço e campanha dos produtos com mais chance de girar. Em uma loja de que cuidei, as vendas foram de R$ 9 mil para cerca de R$ 40 mil por mês.','Quero vender mais','Minha loja está vendendo pouco e quero entender por onde começar.'],
 ['Vendo sem lucro','Mais margem','Começo pela conta de cada SKU, com comissão, frete, imposto e anúncio. Depois ajusto preço e campanha.','Quero mais margem','Minha loja vende, mas sobra pouco em cada venda.'],
 ['Estoque bagunçado','Estoque certo','Começo cruzando o estoque físico com as reservas e os anúncios, por variação. Assim você não vende o que não tem.','Quero organizar a loja','Meu estoque não bate com o que está anunciado.'],
 ['Anúncio não aparece','Mais visitas','Começo por título, descrição e imagens com SEO para marketplaces, e só então coloco verba em anúncio.','Quero aparecer mais','Meus anúncios quase não aparecem na busca.']
