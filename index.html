@@ -83,7 +83,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 .flow p,.serv p{color:var(--soft);font-size:16px}
 .serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:32px}
 .serv li{padding:22px 0;border-top:2px solid var(--ink)}
-.serv .all2{grid-column:1/-1}
+.serv .all2{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px}.all2 .btn{flex:none}
 .sun .serv p{color:var(--ink)}
 
 .wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:32px}
@@ -512,7 +512,7 @@ nav{padding-block:4px}
 <li><h3>Revisar anúncios</h3><p>Reescrevo títulos e descrições com SEO para marketplaces e aponto o que melhorar nas imagens.</p></li>
 <li><h3>Cuidar das campanhas</h3><p>Planejo e acompanho Mercado Livre Ads e Meta Ads, de olho em ROAS, ACOS e margem.</p></li>
 <li><h3>Organizar a rotina</h3><p>Acompanho estoque, pedidos, atendimento e devoluções, com relatórios por SKU.</p></li>
-<li class="all2"><h3>Visita presencial</h3><p>Vou até a empresa para ver estoque, expedição e rotina de perto. Atendo qualquer cidade do Brasil. A visita e as despesas de viagem são cobradas à parte e combinadas antes.</p></li>
+<li class="all2"><div><h3>Visita presencial</h3><p>Vou até a empresa para ver estoque, expedição e rotina de perto. Atendo qualquer cidade do Brasil. A visita e as despesas de viagem são cobradas à parte e combinadas antes.</p></div><a class="btn" id="visita" href="#contato">Marcar uma visita</a></li>
 </ul>
 </div></section>
 
@@ -723,6 +723,13 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
   location.replace(a.hash);
   history.replaceState(null,'',location.pathname+location.search);
 }));
+
+$('visita').addEventListener('click',()=>{
+  // não apaga o que a pessoa já escreveu
+  if(msg.value===auto)auto=msg.value=`Oi, Bryan! Quero marcar uma visita presencial.\n\nEmpresa: \nCidade: \nMelhores dias e horários: \nLink da loja: `;
+  else if(!msg.value.includes('visita presencial'))msg.value+='\n\nTambém quero marcar uma visita presencial.';
+  mail();
+});
 
 const parts={};
 const near=new IntersectionObserver(es=>{es.forEach(e=>parts[e.target.id||'top']=e.isIntersecting);document.querySelector('.hero').classList.toggle('away',!parts.top);$('float').classList.toggle('up',!parts.top&&!parts.contato)});
