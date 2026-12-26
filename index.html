@@ -49,7 +49,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .hero{padding-top:clamp(20px,3vw,44px);padding-bottom:0}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:end}
 .hero .in{row-gap:0}.hero .pic{grid-area:1/2/3/3}.hero .say{align-self:end}.hero .crate{padding-bottom:28px;align-self:start}
-.hero .pic{overflow:visible}.hero .code,.hi,.tag,.stamp,#out,#redo,.all{display:none}
+.hero .pic{overflow:visible}.hero .code,.hi,.tag,.stamp,#out,#redo,.btn.all{display:none}
 .hero p{margin:18px 0 26px;font-size:19px}
 .hero svg{display:block;width:100%;height:auto}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -161,7 +161,9 @@ input{width:100%;height:48px;padding:0 12px;border:2px solid var(--ink);border-r
 .jobs time{font-weight:700;color:var(--blue)}
 .jobs small{display:block;margin-top:6px;font-size:15px;font-weight:600}
 .jobs p{color:var(--soft)}
-.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-top:36px;padding-top:32px;border-top:4px solid var(--ink)}
+.know{margin-top:32px}
+.cert{display:flex;align-items:center;gap:clamp(18px,3vw,40px);margin-top:36px;padding:clamp(20px,3vw,36px);border-radius:8px;background:var(--sun)}
+.cert svg{flex:none}.cert h3{font-size:clamp(22px,2.6vw,30px);font-stretch:86%;font-weight:850;line-height:1.1}.cert .btn{margin-top:16px}
 .know p{color:var(--soft);font-size:16px}
 .mail{display:block;margin:22px 0;font-size:clamp(20px,4.2vw,40px);font-weight:800;font-stretch:85%;overflow-wrap:anywhere}
 footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15px}
@@ -205,8 +207,9 @@ nav{padding-block:4px}
 .done .pain{visibility:hidden}.done .out{visibility:visible}
 .hero .code{grid-area:4/1;display:block;width:100%!important;height:30px!important;margin:12px 0;color:var(--ink)}
 .go{justify-content:space-between;width:100%;min-height:58px}
+.cert{flex-direction:column;align-items:flex-start}.cert svg{width:84px;height:105px}
 .nums{gap:0}.nums div{display:grid;grid-template-columns:9.6em minmax(0,1fr);gap:14px;align-items:center;padding:16px 0;border-top:2px solid #ffffff40}.nums div:first-child{border-top:0;padding-top:0}.nums strong{font-size:28px}.nums span{margin:0;font-size:16px;line-height:1.4}
-.jobs:not(.open) li:nth-child(n+4){display:none}.all{display:inline-flex;margin-top:8px}
+.jobs:not(.open) li:nth-child(n+4){display:none}.btn.all{display:inline-flex;margin-top:8px}
 .talk{display:flex;flex-direction:column;gap:0}.talk>div:first-child{display:contents}#contato .crate{order:1;margin:24px max(-5vw,-20px) 0}.links{order:2}.talk .mail{margin:28px 0 16px}
 .talk .btn{justify-content:center;width:100%}.talk .btns{margin:14px 0 0}
 .float{overflow:visible}#ride{position:absolute;left:10px;top:-35px;will-change:transform}
@@ -295,7 +298,9 @@ nav{padding-block:4px}
    "hasCredential": {
     "@type": "EducationalOccupationalCredential",
     "name": "Certificação Mercado Livre Product Ads",
-    "validFrom": "2025-11"
+    "validFrom": "2025-11-12",
+    "identifier": "394909554",
+    "url": "https://academy.mercadoads.com/student/award/s828AGcs3ZmxZYwbzbFUfHn3"
    },
    "hasOccupation": {
     "@type": "Occupation",
@@ -380,7 +385,7 @@ nav{padding-block:4px}
      "name": "Em quais marketplaces ele já trabalhou?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Mercado Livre, Amazon, Shopee, Magalu e Americanas. Tem a certificação Mercado Livre Product Ads, emitida em novembro de 2025."
+      "text": "Mercado Livre, Amazon, Shopee, Magalu e Americanas. Tem a certificação Mercado Livre Product Ads, concluída com nota 100 em novembro de 2025."
      }
     },
     {
@@ -463,7 +468,7 @@ nav{padding-block:4px}
 <section class="band blue" aria-label="Resultados"><div class="in nums">
 <div><strong>2019</strong><span>foi quando comecei em marketing e design. Em marketplaces, desde 2023</span></div>
 <div><strong>5 canais</strong><span>Mercado Livre, Amazon, Shopee, Magalu e Americanas</span></div>
-<div><strong>Certificação</strong><span>Mercado Livre Product Ads, emitida em novembro de 2025</span></div>
+<div><strong>Nota 100</strong><span>na certificação Mercado Livre Product Ads, em novembro de 2025. <a href="#certificados">Ver&nbsp;certificado</a></span></div>
 </div></section>
 
 <section class="band blue" id="resultados" style="padding-top:0"><div class="in">
@@ -525,9 +530,13 @@ nav{padding-block:4px}
 <h2>Por onde passei</h2>
 <ul class="jobs" id="jobs"></ul>
 <button class="btn alt all" id="all" type="button">Ver a trajetória completa</button>
+<article class="cert" id="certificados">
+<svg viewBox="0 0 120 150" width="120" height="150" aria-hidden="true"><path d="M34 84L22 146L60 126L98 146L86 84Z" fill="#1c2aa6"/><path d="M60 126L98 146L86 84L60 96Z" fill="#17173a" opacity=".25"/><circle cx="60" cy="56" r="52" fill="#2536c9"/><circle cx="60" cy="56" r="41" fill="#ffd91a"/><text x="60" y="68" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-size="34" font-weight="850" fill="#17173a">100</text></svg>
+<div><h3>Certificação Mercado Livre Product Ads</h3><p>Concluída por Bryan Luan Gomes de Almeida em 12 de novembro de 2025, com pontuação 100 na Mercado Ads Academy. Código 394909554.</p>
+<a class="btn" href="https://academy.mercadoads.com/student/award/s828AGcs3ZmxZYwbzbFUfHn3" rel="noopener">Conferir certificado</a></div>
+</article>
 <div class="know">
-<div><h3>Certificação</h3><p>Mercado Livre Product Ads, emitida em novembro de 2025.</p></div>
-<div><h3>Formação técnica</h3><p>Design Gráfico na SAGA e Marketing na Escola Server, de 2018 a 2020.</p></div>
+<div><h3>Formação técnica</h3><p>Design Gráfico na SAGA e Marketing na Escola Server, de 2018 a 2020. Animação na SAGA, com certificado de dezembro de 2021.</p></div>
 </div>
 </div></section>
 
@@ -547,7 +556,7 @@ nav{padding-block:4px}
 <h2>Resumo para quem está contratando</h2>
 <div>
 <details open><summary>O que o Bryan Almeida faz?</summary><p>Gestão de marketplaces e de e-commerce: cadastro e catálogo, SEO de anúncios, preço e margem, campanhas, estoque, expedição e pós-venda. Quando a loja precisa, também cria banners e fotos de anúncio.</p></details>
-<details><summary>Em quais marketplaces ele já trabalhou?</summary><p>Mercado Livre, Amazon, Shopee, Magalu e Americanas. Tem a certificação Mercado Livre Product Ads, emitida em novembro de 2025.</p></details>
+<details><summary>Em quais marketplaces ele já trabalhou?</summary><p>Mercado Livre, Amazon, Shopee, Magalu e Americanas. Tem a certificação Mercado Livre Product Ads, concluída com nota 100 em novembro de 2025.</p></details>
 <details><summary>Quais ERPs e integradores ele já usou?</summary><p>Bling, Tiny, Totvs, AnyMarket e UpSeller. Também trabalha com Excel, Shopify e Wix.</p></details>
 <details><summary>Ele atende empresas de fora de São Paulo? Faz visita presencial?</summary><p>Sim. O trabalho é remoto, por projeto, para empresas de todo o Brasil. Ele também faz visita presencial em qualquer cidade do país. A visita e as despesas de viagem são cobradas à parte e combinadas antes.</p></details>
 <details><summary>Como contratar?</summary><p>Pelo e-mail bryan.marketing@hotmail.com ou pelo LinkedIn. Ajuda mandar o link da loja ou de um anúncio e dizer onde ela vende hoje.</p></details>
@@ -602,7 +611,7 @@ const kit=[
  ['Magalu','Catálogo, campanhas sazonais e reputação da loja.',['CTB','ANTU']],
  ['Americanas','Planejamento e acompanhamento de anúncios.',['CTB']]]],
 ['Mídia paga',[
- ['Mercado Livre Ads','Campanhas acompanhadas por ROAS, ACOS e margem. Tenho a certificação Product Ads, emitida em novembro de 2025.',['Mobimax','Lotus']],
+ ['Mercado Livre Ads','Campanhas acompanhadas por ROAS, ACOS e margem. Tenho a certificação Product Ads, concluída com nota 100 em novembro de 2025.',['Mobimax','Lotus']],
  ['Meta Ads','Campanhas e remarketing para trazer o cliente de volta, na Lotus e na Lorys Fashion, loja física no Brás.',['Lotus','Lorys Fashion']]]],
 ['Loja própria e planilhas',[
  ['Shopify','Página inicial e banners da loja.',['Mobimax'],'Milhões de empresas em mais de 175 países usam a plataforma.','https://www.shopify.com/news/shopify-q2-2026-financial-results'],
