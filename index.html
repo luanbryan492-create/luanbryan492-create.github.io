@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bryan Almeida</title>
+<meta name="claude:search" content="Portfólio de Bryan Almeida, gerente de operações de e-commerce e marketplaces. Mostra o caso Lotus no Mercado Livre, os serviços, a trajetória, uma calculadora de margem por venda e o contato. Visual amarelo e azul com uma caixa e etiqueta de envio ilustradas.">
+<meta name="description" content="Gestão de marketplaces por projeto: catálogo, preços, anúncios, estoque e expedição. Cinco anos de experiência em e-commerce e marketing digital.">
+<meta property="og:title" content="Bryan Almeida, gestão de marketplaces">
+<meta property="og:description" content="Catálogo, preços, anúncios, estoque e expedição, por projeto e 100% remoto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232536c9'/%3E%3Cpath d='M6 11h20v15H6z' fill='%23d79a5b'/%3E%3Cpath d='M13 11h6v15h-6z' fill='%23ffd91a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<style>
+:root{color-scheme:light;--sun:#ffd91a;--ink:#17173a;--blue:#2536c9;--soft:#4b4b6b;--line:#d9d9e4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.in{max-width:1160px;margin:auto}
+h1,h2{font-stretch:88%;font-weight:850;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.blue :focus-visible{outline-color:#fff}
+.sun{background:var(--sun)}.blue{background:var(--blue);color:#fff}
+
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:14px max(5vw,16px);background:var(--sun)}
+nav b{margin-right:auto;font-size:19px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.hero{padding-top:clamp(20px,3vw,44px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.hero p{margin:18px 0 26px;font-size:19px}
+.hero svg{display:block;width:100%;height:auto}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);border-radius:6px;background:var(--ink);color:#fff;font:700 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+
+.nums{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:24px 40px}
+.nums strong{display:block;font-size:clamp(34px,5vw,58px);font-stretch:80%;font-weight:850;line-height:1.05}
+.nums span{display:block;max-width:30ch;margin-top:6px}
+
+.lead{margin:16px 0 36px;font-size:19px}
+ol,ul{list-style:none;margin:0;padding:0}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 22px;border-top:4px solid var(--blue)}
+.flow li{position:relative;padding-top:24px}
+.flow li::before{content:"";position:absolute;top:-13px;left:0;width:22px;height:22px;border-radius:50%;background:var(--sun);border:4px solid var(--blue)}
+.flow p,.serv p{color:var(--soft);font-size:16px}
+.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:32px}
+.serv li{padding:22px 0;border-top:2px solid var(--ink)}
+.sun .serv p{color:var(--ink)}
+
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;margin-top:8px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start}
+label{display:grid;gap:6px;font-weight:600;font-size:15px;align-content:end}
+input{width:100%;height:48px;padding:0 12px;border:2px solid #fff;border-radius:6px;background:#fff;color:var(--ink);font:700 18px Archivo,Arial,sans-serif}
+.res{background:#fff;color:var(--ink);border-radius:8px;padding:clamp(20px,3vw,32px)}
+.res strong{display:block;font-size:clamp(38px,6vw,60px);font-stretch:80%;font-weight:850;line-height:1.05}
+.res.neg strong{color:#c4192d}
+.row{display:grid;grid-template-columns:7.5em 1fr 6.2em;gap:12px;align-items:center;margin-top:10px;font-size:15px}
+.row i{display:block;height:18px;background:var(--blue);border-radius:2px}
+.row.win i{background:var(--sun)}
+.row em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.res .eq{margin-top:20px;padding-top:16px;border-top:2px solid var(--line)}
+.note{margin-top:20px;font-size:14px}
+
+.jobs{margin-top:32px}
+.jobs li{display:grid;grid-template-columns:9em minmax(0,1fr) minmax(0,1.7fr);gap:6px 28px;padding:20px 0;border-top:2px solid var(--line)}
+.jobs time{font-weight:700;color:var(--blue)}
+.jobs small{display:block;margin-top:6px;font-size:15px;font-weight:600}
+.jobs p{color:var(--soft)}
+.know{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:36px;padding-top:32px;border-top:4px solid var(--ink)}
+.know p{color:var(--soft);font-size:16px}
+.mail{display:block;margin:22px 0;font-size:clamp(20px,4.2vw,40px);font-weight:800;font-stretch:85%;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);background:var(--ink);color:#fff;font-size:15px}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid var(--blue);margin-left:9px}.flow li{padding:0 0 24px 28px}.flow li::before{top:2px;left:-13px}.flow li:last-child{padding-bottom:0}}
+@media(max-width:680px){.hero .in,.nums,.serv,.know{grid-template-columns:minmax(0,1fr)}.hero .in{gap:12px}.jobs li{grid-template-columns:minmax(0,1fr)}nav a:not(.keep){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><b>Bryan Almeida</b><a href="#caso">Caso Lotus</a><a href="#servicos">Serviços</a><a href="#margem">Calculadora</a><a class="keep" href="#contato">Contato</a></nav>
+
+<header class="band hero sun"><div class="in">
+<div>
+<h1>Eu cuido da sua loja nos marketplaces, do anúncio à entrega</h1>
+<p>Cadastro, preço, campanha, estoque e expedição na mesma mão. Atendo por projeto, 100% remoto, de São Paulo para todo o Brasil.</p>
+<div class="btns"><a class="btn" href="#contato">Falar comigo</a><a class="btn alt" href="#margem">Calcular minha margem</a></div>
+</div>
+<svg viewBox="0 0 600 500" role="img" aria-label="Caixa de papelão com etiqueta de envio em nome de Bryan Almeida">
+<defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#dfa468"/><stop offset="1" stop-color="#cb8a4a"/></linearGradient><linearGradient id="s" x2="0" y2="1"><stop stop-color="#b57539"/><stop offset="1" stop-color="#99602c"/></linearGradient></defs>
+<path d="M0 500V438L90 412H600V500Z" fill="#f2b90a"/>
+<path d="M60 462L470 462L600 404V500H20Z" fill="#c98f00" opacity=".55"/>
+<path d="M50 150H450V464H50Z" fill="url(#f)"/>
+<path d="M450 150L556 92V396L450 464Z" fill="url(#s)"/>
+<path d="M50 150L164 92H556L450 150Z" fill="#efbd86"/>
+<path d="M214 150L326 92H392L284 150Z" fill="#2536c9"/>
+<path d="M214 150H284V206L272 200L260 207L248 200L236 207L225 200L214 206Z" fill="#1c2aa6"/>
+<path d="M50 150H450" stroke="#fbd9b0" stroke-width="3"/>
+<path d="M50 440H450V464H50Z" fill="#a96c34" opacity=".45"/>
+<g fill="none" stroke="#7a4a1f" stroke-width="5" stroke-linejoin="round"><path d="M482 300V250M470 264L482 248L494 254"/><path d="M516 280V230M504 244L516 228L528 234"/><path d="M472 322L530 288"/></g>
+<path d="M92 226H416V436H92Z" fill="#8a5424" opacity=".4"/>
+<path d="M84 218H408V428H84Z" fill="#fff"/>
+<path d="M84 218H408V256H84Z" fill="#17173a"/>
+<g font-family="Archivo,Arial,sans-serif" fill="#17173a">
+<text x="100" y="244" font-size="19" font-weight="800" fill="#fff">Pronto para envio</text>
+<text x="100" y="281" font-size="15" fill="#4b4b6b">Remetente</text>
+<text x="100" y="306" font-size="24" font-weight="850">Bryan Almeida</text>
+<text x="100" y="334" font-size="15" fill="#4b4b6b">Destinatário</text>
+<text x="100" y="359" font-size="24" font-weight="850">Seu cliente</text></g>
+<path d="M84 372H408" stroke="#17173a" stroke-width="2" stroke-dasharray="7 5"/>
+<g id="bars" fill="#17173a"></g>
+<g fill="#17173a"><path d="M316 274h76v76h-76z"/><path d="M324 282h60v60h-60z" fill="#fff"/><path d="M334 314l16 16 26-32" fill="none" stroke="#2536c9" stroke-width="9"/></g>
+</svg>
+</div></header>
+
+<main>
+<section class="band blue" aria-label="Resultados"><div class="in nums">
+<div><strong>+ de R$ 500 mil</strong><span>faturados, somando as empresas em que trabalhei</span></div>
+<div><strong>5 anos</strong><span>em e-commerce e marketing digital</span></div>
+<div><strong>5 canais</strong><span>Mercado Livre, Amazon, Shopee, Magalu e Americanas</span></div>
+</div></section>
+
+<section class="band" id="caso"><div class="in">
+<h2>Lotus: um canal no Mercado Livre criado do zero</h2>
+<p class="lead">A Lotus ainda não tinha uma operação estruturada no Mercado Livre. Implantei o canal em 2026 e hoje gerencio todas as etapas, do cadastro ao pós-venda.</p>
+<ol class="flow">
+<li><h3>Catálogo</h3><p>Cadastro dos produtos e das variações, com os anúncios organizados por SKU.</p></li>
+<li><h3>Preço e margem</h3><p>Análise de vendas, conversão e margem por SKU para decidir preço e promoção.</p></li>
+<li><h3>Mídia paga</h3><p>Campanhas priorizadas pelos números de cada produto.</p></li>
+<li><h3>Estoque</h3><p>Cruzamento do estoque físico com as reservas e o que está anunciado.</p></li>
+<li><h3>Expedição e pós-venda</h3><p>Separação, etiquetas no UpSeller e prazos de coleta combinados com a loja.</p></li>
+</ol>
+<p style="margin-top:32px">Também uso inteligência artificial na rotina para encontrar anúncios pausados, acompanhar pendências e conferir se as correções entraram no ar.</p>
+</div></section>
+
+<section class="band sun" id="servicos"><div class="in">
+<h2>O que posso assumir na sua operação</h2>
+<ul class="serv">
+<li><h3>Abrir um canal de vendas</h3><p>Estruturo a loja no marketplace, com catálogo, variações, preços e rotina de envio.</p></li>
+<li><h3>Revisar anúncios</h3><p>Reescrevo títulos e descrições com SEO para marketplaces e aponto o que melhorar nas imagens.</p></li>
+<li><h3>Cuidar das campanhas</h3><p>Planejo e acompanho Mercado Livre Ads e Meta Ads, de olho em ROAS, ACOS e margem.</p></li>
+<li><h3>Organizar a rotina</h3><p>Acompanho estoque, pedidos, atendimento e devoluções, com relatórios por SKU.</p></li>
+</ul>
+</div></section>
+
+<section class="band blue" id="margem"><div class="in">
+<h2>Quanto sobra em cada venda?</h2>
+<p class="lead">Troque os números pelos do seu produto. Vale fazer essa conta antes de mexer em preço ou campanha.</p>
+<div class="calc">
+<form class="fields" id="form"></form>
+<div class="res" id="res" aria-live="polite"><span id="lab"></span><strong id="left"></strong><p id="pct"></p><div id="rows"></div><p class="eq" id="eq"></p></div>
+</div>
+<p class="note">Os valores iniciais são um exemplo. Confira a comissão e o frete do seu anúncio no próprio marketplace.</p>
+</div></section>
+
+<section class="band" id="trajetoria"><div class="in">
+<h2>Por onde passei</h2>
+<ul class="jobs" id="jobs"></ul>
+<div class="know">
+<div><h3>Ferramentas</h3><p>Bling, AnyMarket, UpSeller, Shopify, Excel, Canva, Photoshop e CapCut Pro.</p></div>
+<div><h3>Certificação</h3><p>Mercado Livre Product Ads, emitida em novembro de 2025 e válida até novembro de 2027.</p></div>
+<div><h3>Formação técnica</h3><p>Design Gráfico na SAGA e Marketing na Escola Server, de 2018 a 2020.</p></div>
+</div>
+</div></section>
+
+<section class="band sun" id="contato"><div class="in">
+<h2>Me conte o que está travando sua loja</h2>
+<p style="margin-top:16px">Mande o link da loja ou de um anúncio e o que você quer melhorar.</p>
+<a class="mail" href="mailto:bryan.marketing@hotmail.com?subject=Projeto%20de%20marketplace">bryan.marketing@hotmail.com</a>
+<div class="btns"><button class="btn" id="copy" type="button">Copiar e-mail</button><a class="btn alt" href="https://www.linkedin.com/in/bryan-luan-85337421b/" rel="noopener">Ver LinkedIn</a></div>
+</div></section>
+</main>
+<footer>Bryan Almeida. Gestão de marketplaces, São Paulo.</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+
+// Código de barras da etiqueta
+let x=100;
+$('bars').innerHTML=[3,6,2,4,7,2,5,3,8,2,4,3,6,2,7,4,2,5,3,6,2,8,3,4,2,6,3,5].map(w=>{const r=`<rect x="${x}" y="384" width="${w}" height="32"/>`;x+=w+6.2;return r}).join('');
+
+// Trajetória
+$('jobs').innerHTML=[
+['2026 até hoje','Lotus','Gerente de Operações de E-commerce','Implantação e gestão do canal: catálogo, preços, promoções, mídia paga e expedição.','Mercado Livre'],
+['2025','Mobimax','Analista de E-commerce Júnior','Análise de vendas por SKU, conversão e Buy Box, atualização de anúncios e materiais gráficos.','Mercado Livre e Amazon'],
+['2024 a 2025','Bio LED Brasil','Analista de E-commerce','Planejamento de anúncios, acompanhamento de campanhas e revisão de títulos, descrições e imagens.','Mercado Livre Ads e Americanas'],
+['2023 a 2024','ANTU','Analista de E-commerce','Gestão do catálogo, campanhas sazonais e ações de reputação da loja.','Magalu'],
+['2023','CTB Iluminação','Analista de E-commerce','Análise do desempenho dos anúncios em quatro canais.','Mercado Livre, Americanas, Shopee e Magalu']
+].map(([t,e,c,d,m])=>`<li><time>${t}</time><div><h3>${e}</h3>${c}</div><div><p>${d}</p><small>${m}</small></div></li>`).join('');
+
+// Calculadora de margem
+const fields=[['preco','Preço de venda (R$)','129,90'],['custo','Custo do produto (R$)','48,00'],['frete','Frete pago por você (R$)','18,00'],['comissao','Comissão (%)','14'],['imposto','Imposto (%)','6'],['ads','Anúncios (% da venda)','8']];
+$('form').innerHTML=fields.map(([id,l,v])=>`<label for="${id}">${l}<input id="${id}" inputmode="decimal" autocomplete="off" value="${v}"></label>`).join('');
+const read=id=>{let s=$(id).value.replace(/[^\d.,]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');return parseFloat(s)||0};
+const calc=()=>{
+  const [p,c,f,m,i,a]=fields.map(([id])=>read(id));
+  const left=p-c-f-p*(m+i+a)/100,rest=1-(m+i+a)/100;
+  $('lab').textContent=left<0?'Prejuízo por venda':'Sobra por venda';
+  $('left').textContent=brl(Math.abs(left));
+  $('res').classList.toggle('neg',left<0);
+  $('pct').textContent=p?`${(left/p*100).toLocaleString('pt-BR',{maximumFractionDigits:1})}% do preço de venda`:'Informe o preço de venda';
+  const parts=[['Produto',c],['Frete',f],['Comissão',p*m/100],['Imposto',p*i/100],['Anúncios',p*a/100],['Sobra',Math.max(left,0)]];
+  const max=Math.max(...parts.map(q=>q[1]),1);
+  $('rows').innerHTML=parts.map(([n,v])=>`<div class="row${n==='Sobra'?' win':''}"><span>${n}</span><i style="width:${v/max*100}%"></i><em>${brl(v)}</em></div>`).join('');
+  $('eq').textContent=rest>0?`Com esses custos, o preço mínimo para não ter prejuízo é ${brl(Math.ceil((c+f)/rest*100-1e-6)/100)}.`:'As porcentagens somam 100% ou mais, então nenhum preço cobre os custos.';
+};
+$('form').addEventListener('input',calc);
+$('form').addEventListener('submit',e=>e.preventDefault());
+calc();
+
+$('copy').addEventListener('click',async e=>{
+  const b=e.currentTarget;
+  try{await navigator.clipboard.writeText('bryan.marketing@hotmail.com');b.textContent='E-mail copiado'}
+  catch{b.textContent='Selecione o e-mail acima'}
+  setTimeout(()=>b.textContent='Copiar e-mail',2500);
+});
+}
+</script>
+</body>
+</html>
