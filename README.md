@@ -11,4 +11,4 @@ Site de portfólio para projetos de gestão de marketplaces: caso Lotus, serviç
 
 ## Contato
 
-bryan.marketing@hotmail.com · [LinkedIn](https://www.linkedin.com/in/bryan-luan-85337421b/)
+[WhatsApp](https://wa.me/5511950342841) · bryan.marketing@hotmail.com · [LinkedIn](https://www.linkedin.com/in/bryan-luan-85337421b/)
