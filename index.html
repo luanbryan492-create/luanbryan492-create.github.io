@@ -7,6 +7,11 @@
 <meta name="claude:search" content="Portfólio de Bryan Almeida, gerente de operações de e-commerce e marketplaces. Mostra o caso Lotus no Mercado Livre, dois resultados de vendas, uma galeria de designs, as ferramentas por categoria com gráfico de uso ao passar o mouse, os serviços, a trajetória, uma calculadora de margem por venda e o contato. Na abertura, quem visita escolhe o que trava a loja e recebe uma resposta. Visual amarelo e azul com uma caixa e etiqueta de envio ilustradas.">
 <meta name="description" content="Gestor de marketplaces e e-commerce, remoto e por projeto. Mercado Livre, Amazon, Shopee, Magalu e Americanas, com ERP, anúncios, preço, estoque e expedição.">
 <meta property="og:title" content="Bryan Almeida | Gestor de marketplaces e e-commerce">
+<script>
+// O site sempre abre no topo: sem posição antiga guardada e sem #seção no endereço
+history.scrollRestoration='manual';
+if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+</script>
 <link rel="canonical" href="https://luanbryan492-create.github.io/">
 <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo em texto">
 <meta property="og:type" content="profile">
@@ -17,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Bryan Almeida, gestão de marketplaces, com uma caixa pronta para envio">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:description" content="Catálogo, preços, anúncios, estoque e expedição, por projeto e 100% remoto.">
+<meta property="og:description" content="Catálogo, preços, anúncios, estoque e expedição, por projeto, remoto e com visita presencial.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232536c9'/%3E%3Cpath d='M6 11h20v15H6z' fill='%23d79a5b'/%3E%3Cpath d='M13 11h6v15h-6z' fill='%23ffd91a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
@@ -78,6 +83,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 .flow p,.serv p{color:var(--soft);font-size:16px}
 .serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:32px}
 .serv li{padding:22px 0;border-top:2px solid var(--ink)}
+.serv .all2{grid-column:1/-1}
 .sun .serv p{color:var(--ink)}
 
 .wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:32px}
@@ -178,7 +184,7 @@ nav{padding-block:4px}
 .hero .say{align-self:auto;padding:8px 20px 0}
 .hero h1{font-size:clamp(31px,9.4vw,40px)}
 .hero .say p,.hero .pic{display:none}
-.hero .hi{display:block;align-self:center;width:calc(100% - 64px);max-width:none;margin:16px 0 -14px;padding:10px 16px 22px;border-top:6px solid var(--blue);border-radius:4px 4px 0 0;background:#fff;font-size:15px;line-height:1.4;transform:rotate(-1.5deg)}.hi b{display:block;font-size:clamp(14px,4.3vw,18px);line-height:1.25}
+.hero .hi{display:block;align-self:center;width:calc(100% - 64px);max-width:none;margin:16px 0 -14px;padding:10px 16px 22px;border-top:6px solid var(--blue);border-radius:4px 4px 0 0;background:#fff;font-size:clamp(13px,3.8vw,15px);line-height:1.4;transform:rotate(-1.5deg)}.hi b{display:block;font-size:clamp(14px,4.3vw,18px);line-height:1.25}
 .crate{position:relative;padding:74px 16px 22px;background:linear-gradient(#dfa468,#c98848);overflow:hidden}
 .crate::before{content:"";position:absolute;inset:0 0 auto;height:44px;background:linear-gradient(#f6d0a2,#e9b67c);clip-path:polygon(7% 0,93% 0,100% 100%,0 100%);box-shadow:none}
 .crate::after{content:"";position:absolute;top:0;left:50%;width:76px;height:92px;margin-left:-38px;background:linear-gradient(#3a4be0 44px,#2536c9 44px);clip-path:polygon(8% 0,92% 0,100% 48%,100% 100%,90% 94%,80% 100%,70% 94%,60% 100%,50% 94%,40% 100%,30% 94%,20% 100%,10% 94%,0 100%,0 48%)}
@@ -244,7 +250,7 @@ nav{padding-block:4px}
    "url": "https://luanbryan492-create.github.io/",
    "email": "mailto:bryan.marketing@hotmail.com",
    "jobTitle": "Gestor de marketplaces e e-commerce",
-   "description": "Profissional independente de gestão de marketplaces, com trabalho por projeto e 100% remoto. Atua em marketing e design desde 2019 e em marketplaces desde 2023.",
+   "description": "Profissional independente de gestão de marketplaces, com trabalho por projeto, remoto e com visita presencial cobrada à parte. Atua em marketing e design desde 2019 e em marketplaces desde 2023.",
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "São Paulo",
@@ -351,6 +357,14 @@ nav{padding-block:4px}
    }
   },
   {
+   "@type": "Service",
+   "name": "Visita presencial",
+   "description": "Visita à empresa para ver estoque, expedição e rotina de perto. É cobrada à parte e combinada antes.",
+   "provider": {
+    "@id": "https://luanbryan492-create.github.io/#bryan"
+   }
+  },
+  {
    "@type": "FAQPage",
    "@id": "https://luanbryan492-create.github.io/#perguntas",
    "mainEntity": [
@@ -380,10 +394,10 @@ nav{padding-block:4px}
     },
     {
      "@type": "Question",
-     "name": "Ele atende empresas de fora de São Paulo?",
+     "name": "Ele atende empresas de fora de São Paulo? Faz visita presencial?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. O trabalho é 100% remoto, por projeto, para empresas de todo o Brasil."
+      "text": "Sim. O trabalho é remoto, por projeto, para empresas de todo o Brasil. Ele também faz visita presencial, cobrada à parte e combinada antes."
      }
     },
     {
@@ -406,9 +420,9 @@ nav{padding-block:4px}
 <header class="band hero sun"><div class="in">
 <div class="say">
 <h1>Eu cuido da sua loja nos marketplaces, do anúncio à entrega</h1>
-<p><span class="more">ERP, preço, campanha, estoque e expedição na mesma mão. </span>Trabalho independente, por projeto e 100% remoto<span class="more">, de São Paulo para todo o Brasil</span>.</p>
+<p><span class="more">ERP, preço, campanha, estoque e expedição na mesma mão. </span>Trabalho independente, por projeto, remoto para todo o Brasil e com visita presencial quando precisar.</p>
 </div>
-<p class="hi"><b id="hi">Oi! Que bom ter você aqui.</b><span>Trabalho por projeto e 100% remoto.</span></p>
+<p class="hi"><b id="hi">Oi! Que bom ter você aqui.</b><span>Atendo remoto ou com visita presencial.</span></p>
 <div class="crate"><div class="label" id="label">
 <p class="tag" aria-hidden="true"><b>Etiqueta de coleta</b><span>Bryan Almeida</span></p>
 <h2 class="ask" id="ask">O que mais trava sua loja hoje?</h2>
@@ -494,6 +508,7 @@ nav{padding-block:4px}
 <li><h3>Revisar anúncios</h3><p>Reescrevo títulos e descrições com SEO para marketplaces e aponto o que melhorar nas imagens.</p></li>
 <li><h3>Cuidar das campanhas</h3><p>Planejo e acompanho Mercado Livre Ads e Meta Ads, de olho em ROAS, ACOS e margem.</p></li>
 <li><h3>Organizar a rotina</h3><p>Acompanho estoque, pedidos, atendimento e devoluções, com relatórios por SKU.</p></li>
+<li class="all2"><h3>Visita presencial</h3><p>Vou até a empresa para ver estoque, expedição e rotina de perto. A visita é cobrada à parte e combinada antes.</p></li>
 </ul>
 </div></section>
 
@@ -535,7 +550,7 @@ nav{padding-block:4px}
 <details open><summary>O que o Bryan Almeida faz?</summary><p>Gestão de marketplaces e de e-commerce: cadastro e catálogo, SEO de anúncios, preço e margem, campanhas, estoque, expedição e pós-venda. Quando a loja precisa, também cria banners e fotos de anúncio.</p></details>
 <details><summary>Em quais marketplaces ele já trabalhou?</summary><p>Mercado Livre, Amazon, Shopee, Magalu e Americanas. Tem a certificação Mercado Livre Product Ads, válida até novembro de 2027.</p></details>
 <details><summary>Quais ERPs e integradores ele já usou?</summary><p>Bling, Tiny, Totvs, AnyMarket e UpSeller. Também trabalha com Excel, Shopify e Wix.</p></details>
-<details><summary>Ele atende empresas de fora de São Paulo?</summary><p>Sim. O trabalho é 100% remoto, por projeto, para empresas de todo o Brasil.</p></details>
+<details><summary>Ele atende empresas de fora de São Paulo? Faz visita presencial?</summary><p>Sim. O trabalho é remoto, por projeto, para empresas de todo o Brasil. Ele também faz visita presencial, cobrada à parte e combinada antes.</p></details>
 <details><summary>Como contratar?</summary><p>Pelo e-mail bryan.marketing@hotmail.com ou pelo LinkedIn. Ajuda mandar o link da loja ou de um anúncio e dizer onde ela vende hoje.</p></details>
 </div>
 </div></section>
@@ -691,6 +706,14 @@ addEventListener('scroll',()=>{if(phone.matches)tick||=requestAnimationFrame(rid
 // Boas-vindas conforme a hora de quem visita
 const hora=new Date().getHours(),oi=hora<5||hora>17?'Boa noite!':hora<12?'Bom dia!':'Boa tarde!';
 $('hi').textContent=oi+' Que bom ter você aqui.';$('hi2').textContent=oi;
+
+// Os links internos rolam até a seção sem deixar #seção no endereço
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();
+  location.replace(a.hash);
+  history.replaceState(null,'',location.pathname+location.search);
+}));
 
 const parts={};
 const near=new IntersectionObserver(es=>{es.forEach(e=>parts[e.target.id||'top']=e.isIntersecting);document.querySelector('.hero').classList.toggle('away',!parts.top);$('float').classList.toggle('up',!parts.top&&!parts.contato)});
