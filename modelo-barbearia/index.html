@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Modelo Barbearia Navalha</title>
+<meta name="claude:search" content="Landing page de demonstração para uma barbearia fictícia, com agendamento. O visitante escolhe serviço, barbeiro, dia e horário livre, confirma e vê o horário entrar na agenda da barbearia. Visual vermelho, azul-claro e branco, com ilustração de cadeira de barbeiro. Também chamada de site de barbearia ou página de agendamento.">
+<meta name="robots" content="noindex">
+<meta name="description" content="Demonstração de página com agenda para barbearias, por Bryan Almeida.">
+<meta property="og:title" content="Página com agenda para barbearias">
+<meta property="og:description" content="Demonstração: escolha o serviço, o barbeiro e o horário.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--red:#a81d2b;--deep:#6f0f1a;--sky:#a9d9ea;--ink:#241416;--pale:#e4f3f8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.demo{background:var(--ink);color:#fff;font-size:14px;padding:9px max(5vw,16px);text-align:center;margin:0;max-width:none}.demo a{color:#fff}
+header{background:var(--red);color:#fff}nav{display:flex;gap:24px;align-items:center;padding:12px max(5vw,16px)}nav b{font:700 28px 'Barlow Condensed',Impact,sans-serif;margin-right:auto}nav a{color:#fff;text-decoration:none;padding:10px 0}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:24px;padding-left:max(5vw,16px)}.hero>div{padding-block:28px}.hero svg{display:block;width:100%;height:auto}
+h1,h2{font-family:'Barlow Condensed',Impact,sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}h1{font-size:clamp(42px,5vw,52px);margin-bottom:14px}h2{font-size:clamp(34px,4vw,46px);margin-bottom:22px}
+h3{font-size:19px;font-weight:600;margin:22px 0 10px}p{margin:0;max-width:60ch}
+button,.btn{font:600 17px Barlow,system-ui,sans-serif;min-height:46px;border-radius:5px;cursor:pointer}
+.btn{display:inline-block;background:var(--sky);color:var(--ink);border:0;padding:12px 24px;margin-top:22px;text-decoration:none}.btn.r{background:var(--red);color:#fff}.btn:disabled{background:#d9cfd0;color:#5d4b4d;cursor:default}
+:focus-visible{outline:3px solid #1b7fa3;outline-offset:3px}
+.book{background:var(--pale)}.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
+.opt{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(var(--w,150px),1fr))}.opt button{background:#fff;color:var(--ink);border:2px solid #fff;padding:8px 10px;text-align:left;line-height:1.25}.opt small{display:block;font-weight:400;font-size:15px}.opt button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.opt button:disabled{background:transparent;border-color:#c2dbe3;color:#546d75;text-decoration:line-through;cursor:default}
+#hora button,#dia button{text-align:center}
+label{display:block;margin-top:22px;font-weight:600}input{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 12px;font:16px Barlow,system-ui,sans-serif;border:2px solid #7ba9b8;border-radius:5px;background:#fff;color:var(--ink)}
+.owner{background:#fff;padding:22px;border-radius:8px}.owner h3{margin-top:0;font-size:22px}.row{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid #dfe9ec;padding:9px 0}.row.n{background:var(--sky);margin-inline:-10px;padding-inline:10px;border-radius:5px}.row button{min-height:44px;background:none;border:0;color:var(--deep);text-decoration:underline;font-size:15px}
+#ok{margin-top:12px;font-weight:500}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.price div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #dcc9cb;padding:14px 0;font-size:19px}.price b{font-variant-numeric:tabular-nums}
+footer{background:var(--deep);color:#fff}
+@media(max-width:800px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{padding-left:0;gap:0}.hero>div{padding:16px max(5vw,16px) 26px}nav a{display:none}.price{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<p class="demo">Página de demonstração. Barbearia, nomes, preços e horários são fictícios. Criada por <a href="https://luanbryan492-create.github.io">Bryan Almeida</a>.</p>
+<header><nav aria-label="Principal"><b>Barbearia Navalha</b><a href="#agendar">Agendar</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav>
+<div class="hero"><div><h1>Seu horário marcado em menos de um minuto</h1><p>Escolha o serviço, o barbeiro e o melhor horário. Sem esperar resposta no WhatsApp.</p><a class="btn" href="#agendar">Agendar horário</a></div>
+<svg viewBox="0 0 700 480" role="img" aria-label="Cadeira de barbeiro diante de um espelho, ao lado de um poste de barbearia">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9f8fd"/><stop offset="1" stop-color="#8cc6da"/></linearGradient><clipPath id="p"><path d="M590 120h52v210h-52z"/></clipPath></defs>
+<path fill="#a9d9ea" d="M0 0h700v390H0z"/><path fill="#c4e6f1" d="M0 0h700v60H0z"/><path fill="#6f0f1a" d="M0 390h700v90H0z"/><path fill="#fff" opacity=".12" d="M0 390h88v45H0zM176 390h88v45h-88zM352 390h88v45h-88zM528 390h88v45h-88zM88 435h88v45H88zM264 435h88v45h-88zM440 435h88v45h-88zM616 435h84v45h-84z"/>
+<rect x="60" y="44" width="210" height="230" rx="105" fill="#fff"/><rect x="74" y="58" width="182" height="202" rx="91" fill="url(#m)"/><path fill="#fff" opacity=".6" d="M112 216L196 78l22 14-84 142z"/>
+<path fill="#7a4a30" d="M30 296h270v18H30z"/><path fill="#58321f" d="M50 314h16v76H50zM264 314h16v76h-16z"/><path fill="#a81d2b" d="M62 250h26v46H62z"/><path fill="#241416" d="M68 236h14v14H68zM224 262h50v8h-50zM224 270h34v26h-34z"/><path fill="#fff" d="M102 262h30v34h-30zM106 250h22v12h-22z"/><path fill="#d8edf4" d="M122 262h10v34h-10z"/><path fill="#a81d2b" d="M102 272h30v8h-30z"/>
+<ellipse cx="430" cy="424" rx="118" ry="16" fill="#3d070d"/><path fill="#c8d4d8" d="M372 404h116l14 18H358zM416 336h28v70h-28z"/><path fill="#8c9ca2" d="M432 336h12v70h-12z"/>
+<path fill="#c8d4d8" d="M310 372h72v10h-72zM318 318l12-4 20 62h-14z"/>
+<path fill="#a81d2b" d="M350 296h158q12 0 12 14v16q0 12-12 12H350q-16 0-16-20t16-22z"/><path fill="#6f0f1a" d="M336 322h184v4q0 12-12 12H350q-12 0-14-16z"/>
+<path fill="#a81d2b" d="M470 132q8-14 26-10l18 5q17 5 14 22l-24 150h-62z"/><path fill="#6f0f1a" d="M514 127q17 5 14 22l-24 150h-18z"/><path fill="#d13c4b" d="M474 140q6-9 16-8l-26 160h-12z"/>
+<path fill="#a81d2b" d="M484 74h50q12 0 10 12l-5 24q-2 10-13 10h-46q-11 0-9-10l4-24q2-12 9-12z"/><path fill="#6f0f1a" d="M526 74h8q12 0 10 12l-5 24q-2 10-13 10h-8z"/><path fill="#c8d4d8" d="M496 118h12v12h-12z"/>
+<path fill="#241416" d="M364 240h116q8 0 8 9t-8 9H364q-8 0-8-9t8-9z"/><path fill="#c8d4d8" d="M378 258h10v42h-10zM462 258h10v42h-10z"/>
+<g clip-path="url(#p)"><path fill="#fff" d="M590 120h52v210h-52z"/><path fill="#a81d2b" d="M590 170l52-40v26l-52 40zM590 248l52-40v26l-52 40zM590 326l52-40v26l-52 40z"/><path fill="#1b7fa3" d="M590 209l52-40v26l-52 40zM590 287l52-40v26l-52 40zM590 131l52-40v26l-52 40z"/><path fill="#241416" opacity=".14" d="M626 120h16v210h-16z"/></g><path fill="#c8d4d8" d="M582 106h68v16h-68zM582 328h68v16h-68zM604 344h24v46h-24z"/><circle cx="616" cy="92" r="18" fill="#fff"/></svg></div></header>
+<main>
+<section class="band book" id="agendar"><div class="in two"><div><h2>Escolha e confirme</h2>
+<h3 style="margin-top:0">Serviço</h3><div class="opt" id="serv" style="--w:180px"></div><h3>Barbeiro</h3><div class="opt" id="barb" style="--w:120px"></div><h3>Dia</h3><div class="opt" id="dia" style="--w:86px"></div><h3>Horário</h3><div class="opt" id="hora" style="--w:78px"></div>
+<label for="nome">Seu nome<input id="nome" autocomplete="off" maxlength="40" value="Rafael"></label><button class="btn r" id="conf" type="button">Confirmar horário</button><p id="ok" role="status"></p></div>
+<aside class="owner"><h3>O que o barbeiro vê</h3><p id="odia" style="margin-bottom:12px"></p><div id="lista"></div></aside></div></section>
+<section class="band" id="servicos"><div class="in"><h2>Serviços e preços</h2><div class="price" id="precos"></div></div></section></main>
+<footer class="band" id="contato"><div class="in"><h2 style="margin-bottom:10px">Quer uma página assim para sua barbearia?</h2><p>Bryan Almeida monta a página e a liga a um sistema de agenda em seu nome. WhatsApp: (11) 95034-2841.</p><a class="btn" href="https://wa.me/5511950342841?text=Oi%2C%20Bryan!%20Vi%20o%20modelo%20de%20barbearia%20e%20quero%20uma%20p%C3%A1gina%20com%20agenda.">Falar com o Bryan</a></div></footer>
+<script>{
+const $=i=>document.getElementById(i),pad=n=>String(n).padStart(2,'0'),hm=m=>pad(m/60|0)+':'+pad(m%60),
+S=[['Corte',45,30],['Barba',35,30],['Corte e barba',70,60],['Sobrancelha',20,30],['Corte infantil',40,30],['Pigmentação',60,60]],B=['Caio','Diego','Léo'],
+key=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,D=[];
+const now=new Date();for(let i=now.getHours()>=18?1:0;D.length<6;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if(d.getDay())D.push(d)}
+let A=[];D.forEach((d,x)=>B.forEach((b,y)=>[[540,0,'João'],[630,2,'Marcos'],[780,1,'André'],[900,0,'Felipe'],[1020,2,'Bruno']].forEach(([t,s,n],z)=>{if((x+y+z)%3)A.push({d:key(d),b:y,t:t+(y*30),s,n})})));
+let st={s:0,b:0,d:key(D[0]),t:null};
+const free=t=>{const e=t+S[st.s][2],today=st.d===key(new Date()),m=new Date().getHours()*60+new Date().getMinutes();return e<=1140&&!(today&&t<=m)&&!A.some(a=>a.d===st.d&&a.b===st.b&&t<a.t+S[a.s][2]&&e>a.t)};
+const fill=(id,arr,on,pick)=>{const box=$(id),f=[...box.children].indexOf(document.activeElement);box.replaceChildren(...arr.map(([v,a,b,off])=>{const e=document.createElement('button');e.type='button';e.textContent=a;if(b){const s=document.createElement('small');s.textContent=b;e.append(s)}e.disabled=!!off;e.setAttribute('aria-pressed',v===on);e.onclick=()=>pick(v);return e}));if(f>=0)box.children[f]?.focus()};
+const draw=()=>{const T=[];for(let t=540;t<1140;t+=30)T.push(t);if(st.t!==null&&!free(st.t))st.t=null;
+fill('serv',S.map((s,i)=>[i,s[0],`R$ ${s[1]} · ${s[2]} min`]),st.s,v=>{st.s=v;draw()});fill('barb',B.map((b,i)=>[i,b]),st.b,v=>{st.b=v;draw()});
+fill('dia',D.map(d=>[key(d),d.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.',''),`${pad(d.getDate())}/${pad(d.getMonth()+1)}`]),st.d,v=>{st.d=v;draw()});
+fill('hora',T.map(t=>[t,hm(t),'',!free(t)]),st.t,v=>{st.t=v;draw()});
+$('conf').disabled=st.t===null;$('conf').textContent=st.t===null?'Escolha um horário':`Confirmar às ${hm(st.t)}`;
+$('odia').textContent=`Agenda de ${B[st.b]}, ${D.find(d=>key(d)===st.d).toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}`;
+const L=A.filter(a=>a.d===st.d&&a.b===st.b).sort((a,b)=>a.t-b.t);$('lista').replaceChildren(...L.map(a=>{const r=document.createElement('div');r.className='row'+(a.novo?' n':'');const h=document.createElement('b'),x=document.createElement('span'),c=document.createElement('button');h.textContent=hm(a.t);x.textContent=`${a.n}, ${S[a.s][0].toLowerCase()}`;c.type='button';c.textContent='Cancelar';c.setAttribute('aria-label',`Cancelar ${a.n} às ${hm(a.t)}`);c.onclick=()=>{A=A.filter(q=>q!==a);$('ok').textContent=`Horário das ${hm(a.t)} cancelado e liberado.`;draw()};r.append(h,x,c);return r}));if(!L.length)$('lista').textContent='Nenhum horário marcado neste dia.';
+window.claude?.hot?.snapshot?.(()=>({st,A,n:$('nome').value}))};
+$('conf').onclick=()=>{const n=$('nome').value.trim();if(!n){$('ok').textContent='Escreva seu nome para confirmar.';$('nome').focus();return}if(st.t===null||!free(st.t)){draw();return}const t=st.t;A.push({...st,n,novo:1});$('ok').textContent=`Marcado na demonstração: ${n}, ${S[st.s][0].toLowerCase()} com ${B[st.b]} às ${hm(t)}. O horário já entrou na agenda.`;st.t=null;draw()};
+$('nome').oninput=()=>window.claude?.hot?.snapshot?.(()=>({st,A,n:$('nome').value}));
+$('precos').innerHTML=S.map(s=>`<div><span>${s[0]}</span><b>R$ ${s[1]}</b></div>`).join('');
+const start=d=>{if(d?.A){A=d.A;$('nome').value=d.n;if(D.some(x=>key(x)===d.st.d))st=d.st}draw()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script></body></html>
